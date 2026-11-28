@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:24:49+00:00",
+  "updated": "2026-11-28T20:14:57+00:00",
   "splash": {
     "title": "Maine AG Joins Lawsuit Against Trump Administration Over Immigration Restrictions on Taxpayer-Funded Housing",
     "url": "https://www.themainewire.com/2026/11/maine-ag-joins-lawsuit-against-trump-administration-over-immigration-restrictions-on-taxpayer-funded-housing/",
@@ -51,6 +51,13 @@
       "published": "2026-11-28T17:30:19+00:00"
     },
     {
+      "title": "UMaine men’s hockey’s comeback bid falls short",
+      "url": "https://www.centralmaine.com/2026/11/28/umaine-mens-hockeys-comeback-bid-falls-short/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-11-28T19:35:40+00:00"
+    },
+    {
       "title": "Maine women’s basketball falls to Tulane",
       "url": "https://www.centralmaine.com/2026/11/28/maine-womens-basketball-falls-to-tulane/",
       "source": "Central Maine",
@@ -86,25 +93,18 @@
       "published": "2026-11-28T13:30:25+00:00"
     },
     {
-      "title": "‘Blue tsunami’ vindicated Madison’s vision | Opinion",
-      "url": "https://www.centralmaine.com/2026/11/28/blue-tsunami-vindicated-madisons-vision-opinion/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-11-28T17:30:00+00:00"
-    },
-    {
-      "title": "Patriots turn to Tommy DeVito against struggling Chargers",
-      "url": "https://www.centralmaine.com/2026/11/28/patriots-turn-to-tommy-devito-against-struggling-chargers/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-11-28T17:00:00+00:00"
-    },
-    {
       "title": "America’s Long-Running War On Terror Mission In Somalia Gets Another Chapter",
       "url": "https://www.themainewire.com/2026/11/americas-long-running-war-on-terror-mission-in-somalia-gets-another-chapter/",
       "source": "The Maine Wire",
       "tag": "",
       "published": "2026-11-27T15:40:00+00:00"
+    },
+    {
+      "title": "‘Blue tsunami’ vindicated Madison’s vision | Opinion",
+      "url": "https://www.centralmaine.com/2026/11/28/blue-tsunami-vindicated-madisons-vision-opinion/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-11-28T17:30:00+00:00"
     },
     {
       "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
@@ -177,6 +177,13 @@
       "published": "2026-11-28T00:46:06+00:00"
     },
     {
+      "title": "Waldo County Budget Committee advances $17.5 million budget proposal ahead of Dec. 11 hearing",
+      "url": "https://themainemonitor.org/waldo-budget-committee-advances-budget-proposal/",
+      "source": "The Maine Monitor",
+      "tag": "",
+      "published": "2026-11-25T20:50:44+00:00"
+    },
+    {
       "title": "Heating repairs approved for Mexico rec building",
       "url": "https://www.sunjournal.com/2026/11/27/heating-repairs-approved-for-mexico-rec-building/",
       "source": "Sun Journal",
@@ -191,13 +198,6 @@
       "published": "2026-11-27T21:53:27+00:00"
     },
     {
-      "title": "Waldo County Budget Committee advances $17.5 million budget proposal ahead of Dec. 11 hearing",
-      "url": "https://themainemonitor.org/waldo-budget-committee-advances-budget-proposal/",
-      "source": "The Maine Monitor",
-      "tag": "",
-      "published": "2026-11-25T20:50:44+00:00"
-    },
-    {
       "title": "Eustis taking nomination papers for March election",
       "url": "https://www.sunjournal.com/2026/11/27/eustis-taking-nomination-papers-for-march-election/",
       "source": "Sun Journal",
@@ -205,18 +205,18 @@
       "published": "2026-11-27T20:57:29+00:00"
     },
     {
-      "title": "Habitat for Humanity to build 9 homes in Gray",
-      "url": "https://www.pressherald.com/2026/11/27/habitat-for-humanity-to-build-9-homes-in-gray/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-11-27T19:43:12+00:00"
-    },
-    {
       "title": "Jimmy Kimmel Jokes About Lindsey Graham in Hell While Bashing GOP Congressman-Elect",
       "url": "https://www.breitbart.com/entertainment/2026/11/26/jimmy-kimmel-jokes-about-lindsey-graham-in-hell-while-bashing-gay-gop-congressman-elect/",
       "source": "Breitbart",
       "tag": "primary",
       "published": "2026-11-26T15:59:50+00:00"
+    },
+    {
+      "title": "Habitat for Humanity to build 9 homes in Gray",
+      "url": "https://www.pressherald.com/2026/11/27/habitat-for-humanity-to-build-9-homes-in-gray/",
+      "source": "Portland Press Herald",
+      "tag": "",
+      "published": "2026-11-27T19:43:12+00:00"
     },
     {
       "title": "Chellie Pingree wants to investigate Trump’s plans for the Smithsonian",
