@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:45:36+00:00",
+  "updated": "2026-11-29T04:53:26+00:00",
   "splash": {
     "title": "Maine AG Joins Lawsuit Against Trump Administration Over Immigration Restrictions on Taxpayer-Funded Housing",
     "url": "https://www.themainewire.com/2026/11/maine-ag-joins-lawsuit-against-trump-administration-over-immigration-restrictions-on-taxpayer-funded-housing/",
@@ -72,6 +72,13 @@
       "published": "2026-11-28T22:12:22+00:00"
     },
     {
+      "title": "America’s Long-Running War On Terror Mission In Somalia Gets Another Chapter",
+      "url": "https://www.themainewire.com/2026/11/americas-long-running-war-on-terror-mission-in-somalia-gets-another-chapter/",
+      "source": "The Maine Wire",
+      "tag": "",
+      "published": "2026-11-27T15:40:00+00:00"
+    },
+    {
       "title": "Maine Celtics stymied by Long Island",
       "url": "https://www.centralmaine.com/2026/11/28/maine-celtics-stymied-by-long-island/",
       "source": "Central Maine",
@@ -84,13 +91,6 @@
       "source": "Central Maine",
       "tag": "",
       "published": "2026-11-28T23:51:16+00:00"
-    },
-    {
-      "title": "America’s Long-Running War On Terror Mission In Somalia Gets Another Chapter",
-      "url": "https://www.themainewire.com/2026/11/americas-long-running-war-on-terror-mission-in-somalia-gets-another-chapter/",
-      "source": "The Maine Wire",
-      "tag": "",
-      "published": "2026-11-27T15:40:00+00:00"
     },
     {
       "title": "Tulane women’s basketball uses 14-3 fourth-quarter run to subdue UMaine",
@@ -198,18 +198,18 @@
       "published": "2026-11-27T21:53:27+00:00"
     },
     {
-      "title": "Eustis taking nomination papers for March election",
-      "url": "https://www.sunjournal.com/2026/11/27/eustis-taking-nomination-papers-for-march-election/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-11-27T20:57:29+00:00"
-    },
-    {
       "title": "Jimmy Kimmel Jokes About Lindsey Graham in Hell While Bashing GOP Congressman-Elect",
       "url": "https://www.breitbart.com/entertainment/2026/11/26/jimmy-kimmel-jokes-about-lindsey-graham-in-hell-while-bashing-gay-gop-congressman-elect/",
       "source": "Breitbart",
       "tag": "primary",
       "published": "2026-11-26T15:59:50+00:00"
+    },
+    {
+      "title": "Eustis taking nomination papers for March election",
+      "url": "https://www.sunjournal.com/2026/11/27/eustis-taking-nomination-papers-for-march-election/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-11-27T20:57:29+00:00"
     },
     {
       "title": "Habitat for Humanity to build 9 homes in Gray",
