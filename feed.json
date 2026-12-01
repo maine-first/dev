@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:59:55+00:00",
+  "updated": "2026-12-01T10:33:37+00:00",
   "splash": {
     "title": "Poll: Alexandria Ocasio-Cortez Leads Chuck Schumer by 26 Points in Hypothetical 2028 Senate Primary",
     "url": "https://www.breitbart.com/politics/2026/11/30/poll-alexandria-ocasio-cortez-leads-chuck-schumer-hypothetical-2028-senate-primary/",
@@ -14,6 +14,13 @@
       "source": "Drudge Report",
       "tag": "primary",
       "published": "2026-12-01T06:58:36+00:00"
+    },
+    {
+      "title": "Task force falls short on Maine property tax fairness | Letter",
+      "url": "https://www.centralmaine.com/2026/12/01/task-force-falls-short-on-maine-property-tax-fairness-letter/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-01T09:02:00+00:00"
     },
     {
       "title": "Man Jailed In Windham Fires Charged With Arson In 2025 Baldwin House Fire",
@@ -37,13 +44,6 @@
       "published": "2026-11-30T20:40:09+00:00"
     },
     {
-      "title": "Challenge to Trump RNC Pick Tests His Hold on GOP...",
-      "url": "https://feedpress.me/link/20202/17543766/rnc-chair-race-trump-republicans.html",
-      "source": "Drudge Report",
-      "tag": "primary",
-      "published": "2026-12-01T06:58:36+00:00"
-    },
-    {
       "title": "Troopers Arrest Cherryfield Man Wanted for Facebook Threats After 15-Mile Chase",
       "url": "https://www.themainewire.com/2026/11/troopers-arrest-cherryfield-man-wanted-for-facebook-threats-after-15-mile-chase/",
       "source": "The Maine Wire",
@@ -51,15 +51,8 @@
       "published": "2026-11-30T18:14:12+00:00"
     },
     {
-      "title": "Hunt for Vance fans ends in embarrassing result...",
-      "url": "https://feedpress.me/link/20202/17543760/ar-AA2ixBdL",
-      "source": "Drudge Report",
-      "tag": "primary",
-      "published": "2026-12-01T06:58:36+00:00"
-    },
-    {
-      "title": "DeSantis has 'lot of baggage.' Can he shed it?",
-      "url": "https://feedpress.me/link/20202/17543761/c3qpg",
+      "title": "Challenge to Trump RNC Pick Tests His Hold on GOP...",
+      "url": "https://feedpress.me/link/20202/17543766/rnc-chair-race-trump-republicans.html",
       "source": "Drudge Report",
       "tag": "primary",
       "published": "2026-12-01T06:58:36+00:00"
@@ -77,6 +70,62 @@
       "source": "The Maine Wire",
       "tag": "",
       "published": "2026-11-30T17:02:41+00:00"
+    },
+    {
+      "title": "AI should be used for people, not profit | Letter",
+      "url": "https://www.sunjournal.com/2026/12/01/ai-should-be-used-for-people-not-profit-letter/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-01T09:54:00+00:00"
+    },
+    {
+      "title": "Maine Ranks Last in New England for Fourth-Grade Reading Proficiency, According to New Child Well-Being Data.",
+      "url": "https://www.themainewire.com/2026/11/maine-ranks-last-in-new-england-for-fourth-grade-reading-proficiency-according-to-new-child-well-being-data/",
+      "source": "The Maine Wire",
+      "tag": "",
+      "published": "2026-11-30T14:55:09+00:00"
+    },
+    {
+      "title": "Woman’s Literary Union hosts Holiday Tea Party | Sun Spots",
+      "url": "https://www.sunjournal.com/2026/12/01/womans-literary-union-hosts-holiday-tea-party-sun-spots/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "title": "Press Herald Toy Fund counts on Giving Tuesday generosity to help struggling Maine families",
+      "url": "https://www.sunjournal.com/2026/12/01/press-herald-toy-fund-counts-on-giving-tuesday-generosity-to-help-maine-families/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "title": "Crouse House Café in Lewiston gets city permit, hits crowdfunding goal",
+      "url": "https://www.sunjournal.com/2026/12/01/crouse-house-cafe-in-lewiston-gets-city-permit-hits-crowdfunding-goal/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "title": "Report: Maine’s decline in child well-being tied to challenges in literacy and healthcare",
+      "url": "https://www.sunjournal.com/2026/12/01/report-child-well-being-declines-in-maine-tied-to-health-education/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "title": "Hunt for Vance fans ends in embarrassing result...",
+      "url": "https://feedpress.me/link/20202/17543760/ar-AA2ixBdL",
+      "source": "Drudge Report",
+      "tag": "primary",
+      "published": "2026-12-01T06:58:36+00:00"
+    },
+    {
+      "title": "DeSantis has 'lot of baggage.' Can he shed it?",
+      "url": "https://feedpress.me/link/20202/17543761/c3qpg",
+      "source": "Drudge Report",
+      "tag": "primary",
+      "published": "2026-12-01T06:58:36+00:00"
     },
     {
       "title": "Fewer than 2,000 deer are tagged during Maine’s muzzleloader season. Here’s why it’s still the best time to hunt.",
@@ -121,32 +170,25 @@
       "published": "2026-12-01T06:00:00+00:00"
     },
     {
-      "title": "Maine Ranks Last in New England for Fourth-Grade Reading Proficiency, According to New Child Well-Being Data.",
-      "url": "https://www.themainewire.com/2026/11/maine-ranks-last-in-new-england-for-fourth-grade-reading-proficiency-according-to-new-child-well-being-data/",
-      "source": "The Maine Wire",
-      "tag": "",
-      "published": "2026-11-30T14:55:09+00:00"
-    },
-    {
-      "title": "Death Notice: Robert J. Quinn",
-      "url": "https://www.centralmaine.com/2026/12/01/obituaryrobert-j-quinn-2/",
+      "title": "What drought reveals about Maine’s groundwater laws | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/01/what-drought-reveals-about-maines-groundwater-laws-opinion/",
       "source": "Central Maine",
       "tag": "",
-      "published": "2026-12-01T06:01:01+00:00"
+      "published": "2026-12-01T09:20:00+00:00"
     },
     {
-      "title": "Death Notice: Claudette Cecile Poulin Tremback",
-      "url": "https://www.centralmaine.com/2026/12/01/obituaryclaudette-cecile-poulin-tremback/",
+      "title": "Alarming trend of ocean warming cannot be ignored | Letter",
+      "url": "https://www.centralmaine.com/2026/12/01/alarming-trend-of-ocean-warming-cannot-be-ignored-letter/",
       "source": "Central Maine",
       "tag": "",
-      "published": "2026-12-01T06:01:01+00:00"
+      "published": "2026-12-01T09:06:00+00:00"
     },
     {
-      "title": "Death Notice: Rodney L. Chesley",
-      "url": "https://www.centralmaine.com/2026/12/01/obituaryrodney-l-chesley/",
+      "title": "UMF students, staff helping unlock the secrets to aging",
+      "url": "https://www.centralmaine.com/2026/12/01/umf-students-staff-helping-unlock-the-secrets-to-aging/",
       "source": "Central Maine",
       "tag": "",
-      "published": "2026-12-01T06:01:01+00:00"
+      "published": "2026-12-01T09:00:00+00:00"
     },
     {
       "title": "Abdul El-Sayed Claims 'Polite' Vance Meeting Months After Usha Vance Jab",
@@ -163,18 +205,18 @@
       "published": "2026-12-01T02:58:30+00:00"
     },
     {
-      "title": "Trump Nominates Former Republican Rep. Louie Gohmert as U.S. Attorney for Eastern District of Texas",
-      "url": "https://www.breitbart.com/politics/2026/11/30/trump-nominates-louie-gohmert-attorney-eastern-district-texas/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-01T04:31:47+00:00"
-    },
-    {
       "title": "Hispanics Scolded GOP in 2026 by Voting Blue — Dems Shouldn't Assume Those Votes Are Forever",
       "url": "https://redstate.com/beckynoble/2026/11/30/hispanics-scolded-gop-in-2026-by-voting-blue-dems-will-mistakenly-think-those-votes-are-forever-n2209956",
       "source": "RedState",
       "tag": "primary",
       "published": "2026-11-30T20:25:37+00:00"
+    },
+    {
+      "title": "Trump Nominates Former Republican Rep. Louie Gohmert as U.S. Attorney for Eastern District of Texas",
+      "url": "https://www.breitbart.com/politics/2026/11/30/trump-nominates-louie-gohmert-attorney-eastern-district-texas/",
+      "source": "Breitbart",
+      "tag": "primary",
+      "published": "2026-12-01T04:31:47+00:00"
     },
     {
       "title": "Poll Has Some Stunning Numbers for AOC If She Runs Against Schumer or for President",
@@ -184,32 +226,18 @@
       "published": "2026-11-30T19:45:09+00:00"
     },
     {
-      "title": "3 Kennebec County residents charged in beating of man in Oxford County",
-      "url": "https://www.sunjournal.com/2026/11/30/3-kennebec-county-residents-charged-in-beating-of-man-in-oxford-county/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-11-30T23:19:16+00:00"
-    },
-    {
-      "title": "Maine State Police investigating disappearance of man last seen in Caribou a month ago",
-      "url": "https://www.sunjournal.com/2026/11/30/maine-state-police-investigating-disappearance-of-man-last-seen-in-caribou/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-11-30T21:37:30+00:00"
-    },
-    {
-      "title": "Sand programs help keep Rumford, Mexico sidewalks safe in winter",
-      "url": "https://www.sunjournal.com/2026/11/30/sand-programs-help-keep-rumford-mexico-sidewalks-safe-in-winter/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-11-30T19:45:52+00:00"
-    },
-    {
       "title": "Why Dems Shouldn't Wait Until 2028 To Nuke the Filibuster",
       "url": "https://www.realclearpolitics.com/congress/links/why-dems-shouldnt-wait-until-2028-to-nuke-the-filibuster-2026-11-30",
       "source": "RealClearPolitics",
       "tag": "poll",
       "published": "2026-11-30T12:30:08+00:00"
+    },
+    {
+      "title": "Maine State Police investigating disappearance of man last seen in Caribou a month ago",
+      "url": "https://www.pressherald.com/2026/11/30/maine-state-police-investigating-disappearance-of-man-last-seen-in-caribou/",
+      "source": "Portland Press Herald",
+      "tag": "",
+      "published": "2026-11-30T21:37:30+00:00"
     },
     {
       "title": "Portlanders remember man who always remembered them: ‘Vibrant, thoughtful and genuinely kind’",
@@ -219,13 +247,6 @@
       "published": "2026-11-30T21:34:57+00:00"
     },
     {
-      "title": "Dixfield seeking candidates for open Select Board post",
-      "url": "https://www.sunjournal.com/2026/11/30/dixfield-seeking-candidates-for-open-select-board-post/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-11-30T19:20:05+00:00"
-    },
-    {
       "title": "It costs less than a buck. But Maine nonprofits say ‘rounding up’ makes a big difference",
       "url": "https://www.mainepublic.org/business-and-economy/2026-11-30/it-costs-less-than-a-buck-but-maine-nonprofits-say-rounding-up-makes-a-big-difference",
       "source": "Maine Public",
@@ -233,39 +254,11 @@
       "published": "2026-11-30T21:33:06+00:00"
     },
     {
-      "title": "Portland’s Luncheonette makes Esquire’s Best New Restaurants",
-      "url": "https://www.pressherald.com/2026/11/30/portlands-luncheonette-makes-esquires-best-new-restaurants/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-11-30T20:27:14+00:00"
-    },
-    {
-      "title": "Maine radio station goes all in on ‘All I Want for Christmas Is You’ | Column",
-      "url": "https://www.pressherald.com/2026/11/30/maine-radio-station-goes-all-in-on-all-i-want-for-christmas-is-you-column/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-11-30T20:16:32+00:00"
-    },
-    {
       "title": "Nearly two years after fish farm proposal’s demise, coalition aims to protect the iconic Belfast-area watershed",
       "url": "https://themainemonitor.org/belfast-coalition-eyes-protecting-watershed/",
       "source": "The Maine Monitor",
       "tag": "",
       "published": "2026-11-30T20:02:21+00:00"
-    },
-    {
-      "title": "Did the cost of Thanksgiving dinner increase in the Northeast from 2025 to 2026? | Fact brief",
-      "url": "https://www.sunjournal.com/2026/11/30/did-the-cost-of-thanksgiving-dinner-increase-in-the-northeast-from-2025-to-2026-fact-brief/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-11-30T17:00:00+00:00"
-    },
-    {
-      "title": "Berwick appoints its 2nd interim town manager in 2 months",
-      "url": "https://www.pressherald.com/2026/11/30/berwick-appoints-its-2nd-interim-town-manager-in-2-months/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-11-30T19:31:17+00:00"
     },
     {
       "title": "U.S. Fish and Wildlife wants to list Blanding’s turtle as threatened species",
