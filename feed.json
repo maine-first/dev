@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:47:49+00:00",
+  "updated": "2026-12-04T04:05:07+00:00",
   "splash": {
     "title": "Previously Deported Mexican Illegal Sentenced after Being Found in Cargo Van",
     "url": "https://www.themainewire.com/2026/12/delgado-guerrero-sentenced-illegal-reentry-farmington-van/",
@@ -16,18 +16,18 @@
       "published": "2026-12-04T02:14:09+00:00"
     },
     {
-      "title": "Bangor Man Arrested on Domestic Violence Charges After He Followed Victim to Multiple Locations",
-      "url": "https://www.themainewire.com/2026/12/bangor-man-charged-domestic-violence-assault-police-station-crime/",
-      "source": "The Maine Wire",
-      "tag": "",
-      "published": "2026-12-04T00:49:20+00:00"
-    },
-    {
       "title": "Neumann Strikes Again: Federal Judge Tosses Trump’s Maine Girls’ Sports Lawsuit, but Parents’ Fight Is Far From Over",
       "url": "https://www.themainewire.com/2026/12/neumann-strikes-again-federal-judge-tosses-trumps-maine-girls-sports-lawsuit-but-parents-fight-is-far-from-over/",
       "source": "The Maine Wire",
       "tag": "",
       "published": "2026-12-03T20:25:22+00:00"
+    },
+    {
+      "title": "Bangor Man Arrested on Domestic Violence Charges After He Followed Victim to Multiple Locations",
+      "url": "https://www.themainewire.com/2026/12/bangor-man-charged-domestic-violence-assault-police-station-crime/",
+      "source": "The Maine Wire",
+      "tag": "",
+      "published": "2026-12-04T00:49:20+00:00"
     },
     {
       "title": "Breaking Down LD 1: Everything You Need to Know About the Bipartisan Heating and Electricity Relief Bill",
@@ -44,11 +44,25 @@
       "published": "2026-12-03T20:10:11+00:00"
     },
     {
+      "title": "Emergency Ludlow meeting offers no answers about election lockout",
+      "url": "https://www.bangordailynews.com/2026/12/03/aroostook/aroostook-government/ludlow-maine-meeting-election-lock-out-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-04T02:55:12+00:00"
+    },
+    {
       "title": "Michigan State women’s basketball deals UMaine its 4th straight loss",
       "url": "https://www.bangordailynews.com/2026/12/03/sports/college-basketball/michigan-state-womens-basketball-deals-umaine-4th-straight-loss/",
       "source": "Bangor Daily News",
       "tag": "",
       "published": "2026-12-04T02:43:20+00:00"
+    },
+    {
+      "title": "Woman detained along with her father by ICE at Seattle airport details the confrontation",
+      "url": "https://www.bangordailynews.com/2026/12/03/nation/woman-detained-along-with-her-father-by-ice-at-seattle-airport-details-the-confrontation/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-04T02:30:30+00:00"
     },
     {
       "title": "Trump administration is investigating 28 US colleges over ‘affinity’ housing based on race",
@@ -58,11 +72,11 @@
       "published": "2026-12-04T00:00:53+00:00"
     },
     {
-      "title": "High schools Thursday: Monmouth boys basketball fights off Madison",
-      "url": "https://www.centralmaine.com/2026/12/03/high-schools-thursday-monmouth-boys-basketball-fights-off-madison/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-04T02:31:13+00:00"
+      "title": "Poll: Majority Disapprove of How Chuck Schumer Has Handled His Job",
+      "url": "https://www.breitbart.com/politics/2026/12/03/poll-majority-disapprove-of-how-chuck-schumer-has-handled-his-job/",
+      "source": "Breitbart",
+      "tag": "primary",
+      "published": "2026-12-03T22:26:17+00:00"
     },
     {
       "title": "Bangor 4th grader is the breakout star of Penobscot Theatre’s ‘Grinch’ musical",
@@ -72,13 +86,6 @@
       "published": "2026-12-03T23:12:00+00:00"
     },
     {
-      "title": "Poll: Majority Disapprove of How Chuck Schumer Has Handled His Job",
-      "url": "https://www.breitbart.com/politics/2026/12/03/poll-majority-disapprove-of-how-chuck-schumer-has-handled-his-job/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-03T22:26:17+00:00"
-    },
-    {
       "title": "Illinois lawmakers pass bill that could lead to a new Chicago Bears stadium in the state",
       "url": "https://www.bangordailynews.com/2026/12/03/nation/illinois-lawmakers-pass-bill-that-could-lead-to-a-new-chicago-bears-stadium-in-the-state/",
       "source": "Bangor Daily News",
@@ -86,18 +93,11 @@
       "published": "2026-12-03T23:08:38+00:00"
     },
     {
-      "title": "Penobscot County is the 1st in the US to fight an HIV outbreak with long-acting PrEP shots",
-      "url": "https://www.bangordailynews.com/2026/12/03/penobscot/penobscot-health/penobscot-county-hiv-outbreak-prep-shots/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-03T22:42:41+00:00"
-    },
-    {
-      "title": "Maine women’s basketball falls to Michigan State",
-      "url": "https://www.centralmaine.com/2026/12/03/maine-womens-basketball-falls-to-michigan-state/",
+      "title": "High schools Thursday: Monmouth boys basketball fights off Madison",
+      "url": "https://www.centralmaine.com/2026/12/03/high-schools-thursday-monmouth-boys-basketball-fights-off-madison/",
       "source": "Central Maine",
       "tag": "",
-      "published": "2026-12-04T01:56:44+00:00"
+      "published": "2026-12-04T02:31:13+00:00"
     },
     {
       "title": "Maine authorities looking for inmate who walked off jobsite",
@@ -107,11 +107,11 @@
       "published": "2026-12-04T00:41:08+00:00"
     },
     {
-      "title": "Belfast reentry center resident missing after walking off jobsite",
-      "url": "https://www.bangordailynews.com/2026/12/03/midcoast/midcoast-police-courts/brian-robert-cormier-belfast-reentry-center/",
-      "source": "Bangor Daily News",
+      "title": "Maine women’s basketball falls to Michigan State",
+      "url": "https://www.centralmaine.com/2026/12/03/maine-womens-basketball-falls-to-michigan-state/",
+      "source": "Central Maine",
       "tag": "",
-      "published": "2026-12-03T22:32:06+00:00"
+      "published": "2026-12-04T01:56:44+00:00"
     },
     {
       "title": "Ossoff Already Telling Dems How He'd Approach 2028?",
@@ -149,18 +149,18 @@
       "published": "2026-12-03T20:42:25+00:00"
     },
     {
-      "title": "Wildfire in White Mountain National Forest 100% contained",
-      "url": "https://www.pressherald.com/2026/12/03/wildfire-in-white-mountain-national-forest-100-contained/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-12-03T21:55:05+00:00"
-    },
-    {
       "title": "Reagan Institute Poll: Measuring the Fallout From Iran War",
       "url": "https://www.realclearpolitics.com/foreign-policy-national-security/links/reagan-institute-poll-measuring-the-fallout-from-iran-war-2026-12-03",
       "source": "RealClearPolitics",
       "tag": "poll",
       "published": "2026-12-03T12:22:11+00:00"
+    },
+    {
+      "title": "Wildfire in White Mountain National Forest 100% contained",
+      "url": "https://www.pressherald.com/2026/12/03/wildfire-in-white-mountain-national-forest-100-contained/",
+      "source": "Portland Press Herald",
+      "tag": "",
+      "published": "2026-12-03T21:55:05+00:00"
     },
     {
       "title": "Senate appears unlikely to vote on Trump-backed moratorium on future right whale protections",
@@ -259,13 +259,6 @@
       "source": "The Maine Monitor",
       "tag": "",
       "published": "2026-12-02T20:26:45+00:00"
-    },
-    {
-      "title": "'DIGNIDAD' Republican Calls for Amnesty in Wake of 'Blue Tsunami' Midterms",
-      "url": "https://www.breitbart.com/politics/2026/12/02/dignidad-republican-calls-for-amnesty-wake-blue-tsunami-midterms/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-02T21:14:30+00:00"
     },
     {
       "title": "Denmark officials meeting tonight to continue reviewing Poland Spring water extraction permit",
