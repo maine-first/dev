@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:44:03+00:00",
+  "updated": "2026-12-05T00:52:01+00:00",
   "splash": {
     "title": "Lewiston Bakery Draws Unhinged Online Backlash After Trans Redditor Complains That They Stock a Right-Leaning Newspaper",
     "url": "https://www.themainewire.com/2026/12/lewiston-bakery-draws-unhinged-online-backlash-after-trans-redditor-complains-that-they-stock-a-right-leaning-newspaper/",
@@ -49,6 +49,20 @@
       "source": "Portland Press Herald",
       "tag": "",
       "published": "2026-12-04T20:23:18+00:00"
+    },
+    {
+      "title": "Vance faces scrutiny over role...",
+      "url": "https://feedpress.me/link/20202/17556538/vance-jensen-huang-nvidia-senate",
+      "source": "Drudge Report",
+      "tag": "primary",
+      "published": "2026-12-04T23:43:36+00:00"
+    },
+    {
+      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs",
+      "url": "https://www.bangordailynews.com/2026/12/04/nation/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-04T23:19:50+00:00"
     },
     {
       "title": "Portland school board favors keeping 3 middle schools open, moving 5th graders up",
@@ -107,32 +121,11 @@
       "published": "2026-12-04T23:11:28+00:00"
     },
     {
-      "title": "Houlton police arrest 5 in drug trafficking case",
-      "url": "https://www.bangordailynews.com/2026/12/04/aroostook/aroostook-police-courts/houlton-drug-trafficking-arrests/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-04T21:04:55+00:00"
-    },
-    {
       "title": "Mayor declares Saturday ‘Krampus Day’ in Lewiston",
       "url": "https://www.sunjournal.com/2026/12/04/mayor-declares-saturday-krampus-day-in-lewiston/",
       "source": "Sun Journal",
       "tag": "",
       "published": "2026-12-04T22:57:16+00:00"
-    },
-    {
-      "title": "Vance faces scrutiny over role...",
-      "url": "https://feedpress.me/link/20202/17556538/vance-jensen-huang-nvidia-senate",
-      "source": "Drudge Report",
-      "tag": "primary",
-      "published": "2026-12-04T20:58:36+00:00"
-    },
-    {
-      "title": "Rubio 'indispensable' adviser leaving State Dept...",
-      "url": "https://feedpress.me/link/20202/17556540/marco-rubio-state-department-dan-holler",
-      "source": "Drudge Report",
-      "tag": "primary",
-      "published": "2026-12-04T20:58:36+00:00"
     },
     {
       "title": "Lawmakers push to delay shift of SNAP costs to states",
@@ -142,13 +135,6 @@
       "published": "2026-12-04T23:41:47+00:00"
     },
     {
-      "title": "CNN analysis contradicts feds’ claims about Maine Border Patrol agent’s shooting of woman in Chicago",
-      "url": "https://www.sunjournal.com/2026/12/04/cnn-analysis-contradicts-feds-claims-about-maine-border-patrol-agents-shooting-of-woman-in-chicago/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-12-04T22:15:20+00:00"
-    },
-    {
       "title": "Vance Fires 1st Shot in War for 2028 Nomination",
       "url": "https://www.realclearpolitics.com/republican-party/links/vance-fires-1st-shot-in-war-for-2028-nomination-2026-12-04",
       "source": "RealClearPolitics",
@@ -156,18 +142,11 @@
       "published": "2026-12-04T12:40:08+00:00"
     },
     {
-      "title": "Long-acting injectable prophylactic produces results in fighting HIV outbreak in Penobscot County",
-      "url": "https://www.mainepublic.org/health/2026-12-04/long-acting-injectable-prophylactic-has-results-in-fighting-hiv-outbreak-in-penobscot-county",
-      "source": "Maine Public",
-      "tag": "",
-      "published": "2026-12-04T22:57:02+00:00"
-    },
-    {
-      "title": "Robbins Lumber cited for unsafe infrastructure, lack of training and signage in deadly May explosion",
-      "url": "https://www.sunjournal.com/2026/12/04/robbins-lumber-cited-for-lack-of-training-signage-and-safe-infrastructure-in-deadly-may-explosion/",
+      "title": "CNN analysis contradicts feds’ claims about Maine Border Patrol agent’s shooting of woman in Chicago",
+      "url": "https://www.sunjournal.com/2026/12/04/cnn-analysis-contradicts-feds-claims-about-maine-border-patrol-agents-shooting-of-woman-in-chicago/",
       "source": "Sun Journal",
       "tag": "",
-      "published": "2026-12-04T21:41:35+00:00"
+      "published": "2026-12-04T22:15:20+00:00"
     },
     {
       "title": "Questions Swirl As Marco Rubio's Right-Hand Man Joins Growing List of State Department Exits",
@@ -177,18 +156,25 @@
       "published": "2026-12-04T20:17:37+00:00"
     },
     {
+      "title": "Robbins Lumber cited for unsafe infrastructure, lack of training and signage in deadly May explosion",
+      "url": "https://www.sunjournal.com/2026/12/04/robbins-lumber-cited-for-lack-of-training-signage-and-safe-infrastructure-in-deadly-may-explosion/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-04T21:41:35+00:00"
+    },
+    {
+      "title": "Long-acting injectable prophylactic produces results in fighting HIV outbreak in Penobscot County",
+      "url": "https://www.mainepublic.org/health/2026-12-04/long-acting-injectable-prophylactic-has-results-in-fighting-hiv-outbreak-in-penobscot-county",
+      "source": "Maine Public",
+      "tag": "",
+      "published": "2026-12-04T22:57:02+00:00"
+    },
+    {
       "title": "Missing Old Orchard Beach man found dead",
       "url": "https://www.pressherald.com/2026/12/04/missing-old-orchard-beach-man-found-dead/",
       "source": "Portland Press Herald",
       "tag": "",
       "published": "2026-12-04T22:32:45+00:00"
-    },
-    {
-      "title": "Robbins Lumber cited for lack of training, signage and unsafe infrastructure in deadly May explosion",
-      "url": "https://www.pressherald.com/2026/12/04/robbins-lumber-cited-for-lack-of-training-signage-and-safe-infrastructure-in-deadly-may-explosion/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-12-04T21:41:35+00:00"
     },
     {
       "title": "If Rumford voters approve cuts proposed by citizen petition, police and fire departments could shut down",
@@ -259,13 +245,6 @@
       "source": "The Maine Monitor",
       "tag": "",
       "published": "2026-12-04T17:55:50+00:00"
-    },
-    {
-      "title": "GOP Sen. Banks: Jensen Huang Misled Congress, Contradicted Himself",
-      "url": "https://www.breitbart.com/clips/2026/12/03/gop-sen-banks-jensen-huang-misled-congress-contradicted-himself/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-04T03:16:57+00:00"
     }
   ]
 }
