@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:48:23+00:00",
+  "updated": "2026-12-05T05:47:44+00:00",
   "splash": {
     "title": "Lewiston Bakery Draws Unhinged Online Backlash After Trans Redditor Complains That They Stock a Right-Leaning Newspaper",
     "url": "https://www.themainewire.com/2026/12/lewiston-bakery-draws-unhinged-online-backlash-after-trans-redditor-complains-that-they-stock-a-right-leaning-newspaper/",
@@ -30,6 +30,13 @@
       "published": "2026-12-04T16:02:10+00:00"
     },
     {
+      "title": "Jensen Huang Claims Feds Never Warned Him His Lover Was Suspected Chinese Spy",
+      "url": "https://www.themainewire.com/2026/12/jensen-huang-claims-feds-never-warned-him-his-lover-was-suspected-chinese-spy/",
+      "source": "The Maine Wire",
+      "tag": "",
+      "published": "2026-12-04T15:55:37+00:00"
+    },
+    {
       "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
       "url": "https://www.bangordailynews.com/2026/12/04/nation/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/",
       "source": "Bangor Daily News",
@@ -37,11 +44,11 @@
       "published": "2026-12-05T04:24:12+00:00"
     },
     {
-      "title": "Jensen Huang Claims Feds Never Warned Him His Lover Was Suspected Chinese Spy",
-      "url": "https://www.themainewire.com/2026/12/jensen-huang-claims-feds-never-warned-him-his-lover-was-suspected-chinese-spy/",
-      "source": "The Maine Wire",
+      "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+      "url": "https://www.bangordailynews.com/2026/12/04/nation/an-army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood/",
+      "source": "Bangor Daily News",
       "tag": "",
-      "published": "2026-12-04T15:55:37+00:00"
+      "published": "2026-12-05T04:18:50+00:00"
     },
     {
       "title": "Gardiner Police Arrest Two Repeat Offenders After Drugs Found During Traffic Stop",
@@ -65,6 +72,13 @@
       "published": "2026-12-05T02:57:22+00:00"
     },
     {
+      "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
+      "url": "https://www.bangordailynews.com/2026/12/04/nation/even-without-a-livestream-military-execution-of-hasan-for-killing-13-people-is-a-media-event/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-05T01:28:36+00:00"
+    },
+    {
       "title": "Trump renames California national forest after John Wayne days after airport removal",
       "url": "https://www.bangordailynews.com/2026/12/04/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal/",
       "source": "Bangor Daily News",
@@ -79,11 +93,11 @@
       "published": "2026-12-05T01:04:32+00:00"
     },
     {
-      "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
-      "url": "https://www.bangordailynews.com/2026/12/04/nation/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally/",
-      "source": "Bangor Daily News",
+      "title": "Old Orchard Beach to fill $700K budget gap with capital improvement funds",
+      "url": "https://www.pressherald.com/2026/12/04/old-orchard-beach-to-fill-700k-budget-gap-with-capital-improvement-funds/",
+      "source": "Portland Press Herald",
       "tag": "",
-      "published": "2026-12-05T01:03:18+00:00"
+      "published": "2026-12-04T20:23:18+00:00"
     },
     {
       "title": "From Portland to Caribou, many Mainers experienced their warmest Novembers ever",
@@ -100,13 +114,6 @@
       "published": "2026-12-05T03:32:48+00:00"
     },
     {
-      "title": "Maine men’s hockey suffers 4th straight loss",
-      "url": "https://www.centralmaine.com/2026/12/04/maine-mens-hockey-suffers-4th-straight-loss/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-05T03:07:07+00:00"
-    },
-    {
       "title": "Portland school board favors keeping 3 middle schools open, moving 5th graders up",
       "url": "https://www.pressherald.com/2026/12/04/portland-school-board-favors-no-school-closure-moving-5th-grade-to-middle-school/",
       "source": "Portland Press Herald",
@@ -114,18 +121,11 @@
       "published": "2026-12-04T21:00:00+00:00"
     },
     {
-      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs",
-      "url": "https://www.bangordailynews.com/2026/12/04/nation/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-04T23:19:50+00:00"
-    },
-    {
-      "title": "Maranacook girls basketball, paced by freshman duo, take down Winthrop",
-      "url": "https://www.centralmaine.com/2026/12/04/maranacook-girls-basketball-paced-by-freshman-duo-take-down-winthrop/",
+      "title": "Maine men’s hockey suffers 4th straight loss",
+      "url": "https://www.centralmaine.com/2026/12/04/maine-mens-hockey-suffers-4th-straight-loss/",
       "source": "Central Maine",
       "tag": "",
-      "published": "2026-12-05T02:44:47+00:00"
+      "published": "2026-12-05T03:07:07+00:00"
     },
     {
       "title": "After abrupt departure from MSAD 11 school board, Gardiner council fills vacancy",
@@ -135,6 +135,13 @@
       "published": "2026-12-04T20:18:32+00:00"
     },
     {
+      "title": "Maranacook girls basketball, paced by freshman duo, take down Winthrop",
+      "url": "https://www.centralmaine.com/2026/12/04/maranacook-girls-basketball-paced-by-freshman-duo-take-down-winthrop/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-05T02:44:47+00:00"
+    },
+    {
       "title": "Spruce Mountain girls basketball stifles Mt. Abram in opener",
       "url": "https://www.centralmaine.com/2026/12/04/spruce-mountain-girls-basketball-stifles-mt-abram-in-opener/",
       "source": "Central Maine",
@@ -142,18 +149,18 @@
       "published": "2026-12-05T02:07:25+00:00"
     },
     {
-      "title": "High schools Friday: Skowhegan girls basketball downs Brewer",
-      "url": "https://www.centralmaine.com/2026/12/04/high-schools-friday-skowhegan-girls-basketball-downs-brewer/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-05T01:49:54+00:00"
-    },
-    {
       "title": "Vance Fires 1st Shot in War for 2028 Nomination",
       "url": "https://www.realclearpolitics.com/republican-party/links/vance-fires-1st-shot-in-war-for-2028-nomination-2026-12-04",
       "source": "RealClearPolitics",
       "tag": "poll",
       "published": "2026-12-04T12:40:08+00:00"
+    },
+    {
+      "title": "High schools Friday: Skowhegan girls basketball downs Brewer",
+      "url": "https://www.centralmaine.com/2026/12/04/high-schools-friday-skowhegan-girls-basketball-downs-brewer/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-05T01:49:54+00:00"
     },
     {
       "title": "Maine immigrant rights advocates, lawmakers respond to audit that found ICE reduced training for agents",
@@ -224,13 +231,6 @@
       "source": "The Maine Monitor",
       "tag": "",
       "published": "2026-12-04T21:06:59+00:00"
-    },
-    {
-      "title": "Karl Rove Resurfaces to Criticize Vice President JD Vance: 'He's Not a Conservative'",
-      "url": "https://www.breitbart.com/politics/2026/12/04/karl-rove-resurfaces-to-criticize-vice-president-jd-vance-he-s-not-conservative/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-04T16:34:29+00:00"
     },
     {
       "title": "Maine health insurer faces closure",
