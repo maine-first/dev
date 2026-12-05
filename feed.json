@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-05T10:21:24+00:00",
+  "updated": "2026-12-05T11:17:56+00:00",
   "splash": {
-    "title": "Louisiana’s ex-governor bought a house this week on a coastal Maine island",
-    "url": "https://www.bangordailynews.com/2026/12/05/midcoast/midcoast-housing/louisiana-ex-governor-john-bel-edwards-bought-house-islesboro-maine-joam40zk0w/",
+    "title": "GDP Humbug!",
+    "url": "https://www.bangordailynews.com/2026/12/05/opinion/danby-ink/gdp-humbug/",
     "source": "Bangor Daily News",
     "tag": "",
-    "published": "2026-12-05T06:00:00+00:00"
+    "published": "2026-12-05T11:00:00+00:00"
   },
   "items": [
+    {
+      "title": "Vance faces scrutiny over role...",
+      "url": "https://feedpress.me/link/20202/17556538/vance-jensen-huang-nvidia-senate",
+      "source": "Drudge Report",
+      "tag": "primary",
+      "published": "2026-12-05T10:46:36+00:00"
+    },
+    {
+      "title": "Louisiana’s ex-governor bought a house this week on a coastal Maine island",
+      "url": "https://www.bangordailynews.com/2026/12/05/midcoast/midcoast-housing/louisiana-ex-governor-john-bel-edwards-bought-house-islesboro-maine-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-05T06:00:00+00:00"
+    },
     {
       "title": "Lewiston Bakery Draws Unhinged Online Backlash After Trans Redditor Complains That They Stock a Right-Leaning Newspaper",
       "url": "https://www.themainewire.com/2026/12/lewiston-bakery-draws-unhinged-online-backlash-after-trans-redditor-complains-that-they-stock-a-right-leaning-newspaper/",
@@ -44,11 +58,11 @@
       "published": "2026-12-04T15:55:37+00:00"
     },
     {
-      "title": "Vance faces scrutiny over role...",
-      "url": "https://feedpress.me/link/20202/17556538/vance-jensen-huang-nvidia-senate",
-      "source": "Drudge Report",
-      "tag": "primary",
-      "published": "2026-12-05T07:04:40+00:00"
+      "title": "Gardiner Police Arrest Two Repeat Offenders After Drugs Found During Traffic Stop",
+      "url": "https://www.themainewire.com/2026/12/gardiner-traffic-stop-bath-belgrade-drug-charges/",
+      "source": "The Maine Wire",
+      "tag": "",
+      "published": "2026-12-04T13:56:55+00:00"
     },
     {
       "title": "Press Herald Toy Fund gives a lift to older Mainers raising their grandchildren",
@@ -56,13 +70,6 @@
       "source": "Sun Journal",
       "tag": "",
       "published": "2026-12-05T09:00:00+00:00"
-    },
-    {
-      "title": "Gardiner Police Arrest Two Repeat Offenders After Drugs Found During Traffic Stop",
-      "url": "https://www.themainewire.com/2026/12/gardiner-traffic-stop-bath-belgrade-drug-charges/",
-      "source": "The Maine Wire",
-      "tag": "",
-      "published": "2026-12-04T13:56:55+00:00"
     },
     {
       "title": "Iowa detonation should not have happened | Letter",
@@ -100,13 +107,6 @@
       "published": "2026-12-05T06:00:00+00:00"
     },
     {
-      "title": "The Gulf of Maine has an underwater secret that attracts birds from around the world",
-      "url": "https://www.bangordailynews.com/2026/12/05/outdoors/outdoors-contributors/gulf-of-maine-attracts-birds-from-around-the-world-joam40zk0w/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-05T06:00:00+00:00"
-    },
-    {
       "title": "How did Waterville’s Two Cent Bridge get its name?",
       "url": "https://www.centralmaine.com/2026/12/05/how-did-watervilles-two-cent-bridge-get-its-name/",
       "source": "Central Maine",
@@ -135,18 +135,18 @@
       "published": "2026-12-04T12:40:08+00:00"
     },
     {
-      "title": "From Portland to Caribou, many Mainers experienced their warmest Novembers ever",
-      "url": "https://www.sunjournal.com/2026/12/04/from-portland-to-caribou-many-mainers-experienced-their-warmest-novembers-ever/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-12-05T02:46:38+00:00"
-    },
-    {
       "title": "After abrupt departure from MSAD 11 school board, Gardiner council fills vacancy",
       "url": "https://themainemonitor.org/gardiner-fills-msad11-vacancy/",
       "source": "The Maine Monitor",
       "tag": "",
       "published": "2026-12-04T20:18:32+00:00"
+    },
+    {
+      "title": "From Portland to Caribou, many Mainers experienced their warmest Novembers ever",
+      "url": "https://www.sunjournal.com/2026/12/04/from-portland-to-caribou-many-mainers-experienced-their-warmest-novembers-ever/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-05T02:46:38+00:00"
     },
     {
       "title": "Maine Mariners hold on to beat Worcester Railers",
