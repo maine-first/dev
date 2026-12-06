@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-06T11:39:03+00:00",
+  "updated": "2026-12-06T12:42:07+00:00",
   "splash": {
-    "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
+    "title": "Chuck Schumer will not seek reelection in 2028",
     "url": "https://www.bangordailynews.com/2026/12/06/nation/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
     "source": "Bangor Daily News",
     "tag": "",
     "published": "2026-12-06T10:45:23+00:00"
   },
   "items": [
+    {
+      "title": "Stony Brook men’s basketball beats UMaine for 25th consecutive time",
+      "url": "https://www.bangordailynews.com/2026/12/06/sports/umaine-sports/university-of-maine-mens-basketball-stony-brook/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-06T12:20:28+00:00"
+    },
     {
       "title": "Fort Hood Jihadist Shooter Nidal Hasan Executed, Capping 17-Year Demand For Justice",
       "url": "https://www.themainewire.com/2026/12/fort-hood-jihadist-shooter-nidal-hasan-executed-capping-17-year-demand-for-justice/",
@@ -21,6 +28,13 @@
       "source": "Central Maine",
       "tag": "",
       "published": "2026-12-06T09:38:00+00:00"
+    },
+    {
+      "title": "Municipal Waste Solutions CEO says Hampden plant almost at capacity",
+      "url": "https://www.mainepublic.org/environment-and-outdoors/2026-12-06/municipal-waste-solutions-ceo-says-hampden-plant-almost-at-capacity",
+      "source": "Maine Public",
+      "tag": "",
+      "published": "2026-12-06T12:00:00+00:00"
     },
     {
       "title": "Howard Lutnick To Appear For Transcribed Interview Before Senate Committee",
@@ -100,11 +114,11 @@
       "published": "2026-12-06T09:00:00+00:00"
     },
     {
-      "title": "Does Angus King still have what it takes? | Opinion",
-      "url": "https://www.centralmaine.com/2026/12/06/does-angus-king-still-have-what-it-takes-opinion/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-06T09:37:00+00:00"
+      "title": "The Atlantic's Brooks: Vance Understands Need for 'Economically More Progressive' Policies for GOP to Be Working-Class Party",
+      "url": "https://www.breitbart.com/clips/2026/12/05/the-atlantics-brooks-vance-understands-need-for-economically-more-progressive-policies-for-gop-to-be-working-class-party/",
+      "source": "Breitbart",
+      "tag": "primary",
+      "published": "2026-12-05T22:50:39+00:00"
     },
     {
       "title": "Bangor is saving part of checkered tower that guided WWII bombers home",
@@ -135,6 +149,13 @@
       "published": "2026-12-06T06:00:00+00:00"
     },
     {
+      "title": "Does Angus King still have what it takes? | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/06/does-angus-king-still-have-what-it-takes-opinion/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-06T09:37:00+00:00"
+    },
+    {
       "title": "All of Maine’s turkeys deserve a ‘pardon’ | Letter",
       "url": "https://www.centralmaine.com/2026/12/06/all-of-maines-turkeys-deserve-a-pardon-letter/",
       "source": "Central Maine",
@@ -161,20 +182,6 @@
       "source": "Central Maine",
       "tag": "",
       "published": "2026-12-06T09:30:00+00:00"
-    },
-    {
-      "title": "The Atlantic's Brooks: Vance Understands Need for 'Economically More Progressive' Policies for GOP to Be Working-Class Party",
-      "url": "https://www.breitbart.com/clips/2026/12/05/the-atlantics-brooks-vance-understands-need-for-economically-more-progressive-policies-for-gop-to-be-working-class-party/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-05T22:50:39+00:00"
-    },
-    {
-      "title": "Sully Scholle nets game-winner in OT as UMaine men’s hockey beats UNH",
-      "url": "https://www.bangordailynews.com/2026/12/05/sports/college-ice-hockey/sully-scholle-nets-game-winner-in-ot-as-umaine-mens-hockey-beats-unh/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-06T04:43:59+00:00"
     },
     {
       "title": "Vance Fires 2028's 'Opening Shot'",
@@ -219,13 +226,6 @@
       "published": "2026-12-05T23:30:46+00:00"
     },
     {
-      "title": "Scalise Lays Out Aggressive GOP Agenda Before Democrats Seize Control",
-      "url": "https://redstate.com/videos/2026/12/05/scalise-lays-out-aggressive-gop-agenda-before-democrats-seize-control-n2210149",
-      "source": "RedState",
-      "tag": "primary",
-      "published": "2026-12-05T13:54:04+00:00"
-    },
-    {
       "title": "GOP Rep. Bacon: Need Special Investigator for NVIDIA, Huang",
       "url": "https://www.breitbart.com/clips/2026/12/05/gop-rep-bacon-need-special-investigator-for-nvidia-huang/",
       "source": "Breitbart",
@@ -266,13 +266,6 @@
       "source": "Maine Public",
       "tag": "",
       "published": "2026-12-04T23:41:47+00:00"
-    },
-    {
-      "title": "Long-acting injectable prophylactic produces results in fighting HIV outbreak in Penobscot County",
-      "url": "https://www.mainepublic.org/health/2026-12-04/long-acting-injectable-prophylactic-has-results-in-fighting-hiv-outbreak-in-penobscot-county",
-      "source": "Maine Public",
-      "tag": "",
-      "published": "2026-12-04T22:57:02+00:00"
     },
     {
       "title": "If Rumford voters approve cuts proposed by citizen petition, police and fire departments could shut down",
