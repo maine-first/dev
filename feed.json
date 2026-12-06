@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:33:25+00:00",
+  "updated": "2026-12-06T23:30:03+00:00",
   "splash": {
     "title": "Fetherston: Why Should Voters Send Deqa Dhalac Back to Augusta?",
     "url": "https://www.themainewire.com/2026/12/fetherston-why-should-voters-send-deqa-dhalac-back-to-augusta/",
@@ -51,11 +51,25 @@
       "published": "2026-12-06T20:04:36+00:00"
     },
     {
+      "title": "Exclusive — Medicaid Data Shows Republican Midterm Losses Deepened in Places Where GOP Bill Slashed Benefits",
+      "url": "https://www.breitbart.com/politics/2026/12/06/exclusive-medicaid-data-shows-republican-midterm-losses-deepened-in-places-where-gop-bill-slashed-benefits/",
+      "source": "Breitbart",
+      "tag": "primary",
+      "published": "2026-12-06T20:27:04+00:00"
+    },
+    {
       "title": "Debate rages as JD Vance embraces 'populist message'...",
       "url": "https://feedpress.me/link/20202/17559193/fight-rages-within-gop-vance-embraces-populist-message-ahead-2028",
       "source": "Drudge Report",
       "tag": "primary",
       "published": "2026-12-06T20:04:36+00:00"
+    },
+    {
+      "title": "Mariners give in goals in 2nd period, lose to Adirondack",
+      "url": "https://www.centralmaine.com/2026/12/06/mariners-give-in-goals-in-2nd-period-lose-to-adirondack/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-06T23:07:07+00:00"
     },
     {
       "title": "GOP Sen. Tillis: Howard Lutnick 'Needs to Go'",
@@ -79,18 +93,25 @@
       "published": "2026-12-06T19:00:00+00:00"
     },
     {
-      "title": "Protest draws crowd to continue opposing ICE at Scarborough facility",
-      "url": "https://www.sunjournal.com/2026/12/06/protest-draws-crowd-to-continue-opposing-ice-at-scarborough-facility/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-12-06T20:19:28+00:00"
-    },
-    {
       "title": "Mainers learn to cope with seasonal affective disorder in tough times",
       "url": "https://www.bangordailynews.com/2026/12/06/state/state-health/maine-seasonal-affective-disorder/",
       "source": "Bangor Daily News",
       "tag": "",
       "published": "2026-12-06T18:13:02+00:00"
+    },
+    {
+      "title": "Fort Hood Jihadist Shooter Nidal Hasan Executed, Capping 17-Year Demand For Justice",
+      "url": "https://www.themainewire.com/2026/12/fort-hood-jihadist-shooter-nidal-hasan-executed-capping-17-year-demand-for-justice/",
+      "source": "The Maine Wire",
+      "tag": "",
+      "published": "2026-12-05T22:31:47+00:00"
+    },
+    {
+      "title": "Protest draws crowd to continue opposing ICE at Scarborough facility",
+      "url": "https://www.sunjournal.com/2026/12/06/protest-draws-crowd-to-continue-opposing-ice-at-scarborough-facility/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-06T20:19:28+00:00"
     },
     {
       "title": "‘Hunger Games’ leads slow post-holiday box office weekend",
@@ -107,32 +128,11 @@
       "published": "2026-12-06T21:07:09+00:00"
     },
     {
-      "title": "Fort Hood Jihadist Shooter Nidal Hasan Executed, Capping 17-Year Demand For Justice",
-      "url": "https://www.themainewire.com/2026/12/fort-hood-jihadist-shooter-nidal-hasan-executed-capping-17-year-demand-for-justice/",
-      "source": "The Maine Wire",
-      "tag": "",
-      "published": "2026-12-05T22:31:47+00:00"
-    },
-    {
       "title": "Strickland's Plan To Rebuild the California GOP",
       "url": "https://www.realclearpolitics.com/republican-party/links/stricklands-plan-to-rebuild-the-california-gop-2026-12-06",
       "source": "RealClearPolitics",
       "tag": "poll",
       "published": "2026-12-06T12:44:08+00:00"
-    },
-    {
-      "title": "UMaine women’s basketball rolls past Quinnipiac",
-      "url": "https://www.centralmaine.com/2026/12/06/umaine-womens-basketball-rolls-past-quinnipiac/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-06T20:02:48+00:00"
-    },
-    {
-      "title": "Live updates: What’s in store for the AP Top 25 and potentially the CFP rankings",
-      "url": "https://www.bangordailynews.com/2026/12/06/nation/live-updates-whats-in-store-for-the-ap-top-25-and-potentially-the-cfp-rankings/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-06T15:36:43+00:00"
     },
     {
       "title": "Howard Lutnick To Appear For Transcribed Interview Before Senate Committee",
@@ -147,6 +147,20 @@
       "source": "The Maine Wire",
       "tag": "",
       "published": "2026-12-05T15:25:02+00:00"
+    },
+    {
+      "title": "UMaine women’s basketball rolls past Quinnipiac",
+      "url": "https://www.centralmaine.com/2026/12/06/umaine-womens-basketball-rolls-past-quinnipiac/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-06T20:02:48+00:00"
+    },
+    {
+      "title": "Live updates: What’s in store for the AP Top 25 and potentially the CFP rankings",
+      "url": "https://www.bangordailynews.com/2026/12/06/nation/live-updates-whats-in-store-for-the-ap-top-25-and-potentially-the-cfp-rankings/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-06T15:36:43+00:00"
     },
     {
       "title": "Cooper Flagg joins LeBron James with 2,000 NBA points before age 20",
@@ -191,13 +205,6 @@
       "published": "2026-12-06T16:09:32+00:00"
     },
     {
-      "title": "New Maine governor, same old Augusta | Opinion",
-      "url": "https://www.centralmaine.com/2026/12/06/new-maine-governor-same-old-augusta-opinion/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-06T09:38:00+00:00"
-    },
-    {
       "title": "Report: Chuck Schumer Will Not Stand for Reelection in 2028",
       "url": "https://www.breitbart.com/politics/2026/12/06/chuck-schumer-will-not-stand-for-reelection-in-2028/",
       "source": "Breitbart",
@@ -231,13 +238,6 @@
       "source": "Sun Journal",
       "tag": "",
       "published": "2026-12-06T09:00:00+00:00"
-    },
-    {
-      "title": "GOP Sen. Lankford: Need to Fix 'Case-by-Case Piece' of Chip Export Controls",
-      "url": "https://www.breitbart.com/clips/2026/12/05/gop-sen-lankford-need-to-fix-case-by-case-piece-of-chip-export-controls/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-05T22:50:56+00:00"
     },
     {
       "title": "After abrupt departure from MSAD 11 school board, Gardiner council fills vacancy",
