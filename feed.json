@@ -1,13 +1,41 @@
 {
-  "updated": "2026-12-09T20:00:13+00:00",
+  "updated": "2026-12-09T21:30:51+00:00",
   "splash": {
-    "title": "Portland Man Facing Federal False Claim Lawsuit After Obtaining $20k in Covid-Era Loans",
-    "url": "https://www.themainewire.com/2026/12/portland-man-facing-federal-false-claim-lawsuit-after-obtaining-20k-in-covid-era-loans/",
-    "source": "The Maine Wire",
-    "tag": "",
-    "published": "2026-12-09T19:01:09+00:00"
+    "title": "Poll: Vance Leads Rubio 2-to-1 in 2028 GOP Primary Field",
+    "url": "https://www.breitbart.com/politics/2026/12/08/jd-vance-leads-marco-rubio-2028-gop-primary-zogby-poll/",
+    "source": "Breitbart",
+    "tag": "primary",
+    "published": "2026-12-09T05:17:28+00:00"
   },
   "items": [
+    {
+      "title": "Portland Man Facing Federal False Claim Lawsuit After Obtaining $20k in Covid-Era Loans",
+      "url": "https://www.themainewire.com/2026/12/portland-man-facing-federal-false-claim-lawsuit-after-obtaining-20k-in-covid-era-loans/",
+      "source": "The Maine Wire",
+      "tag": "",
+      "published": "2026-12-09T19:01:09+00:00"
+    },
+    {
+      "title": "Oxford Police Officer Injured in Crash After Driver Attempted to Pass Him While His Emergency Lights Were Active",
+      "url": "https://www.themainewire.com/2026/12/oxford-police-officer-injured-in-crash-after-driver-attempted-to-pass-him-while-his-emergency-lights-were-active/",
+      "source": "The Maine Wire",
+      "tag": "",
+      "published": "2026-12-09T20:36:24+00:00"
+    },
+    {
+      "title": "Somerset Deputies Arrest Two Suspects Found Slumped Over in Palmyra Walmart Parking Lot",
+      "url": "https://www.themainewire.com/2026/12/somerset-deputies-arrest-two-suspects-found-slumped-over-in-palmyra-walmart-parking-lot/",
+      "source": "The Maine Wire",
+      "tag": "",
+      "published": "2026-12-09T20:35:22+00:00"
+    },
+    {
+      "title": "Every Maine immigration case in October resulted in removal or voluntary departure",
+      "url": "https://www.bangordailynews.com/2026/12/09/state/state-police-courts/maine-immigration-cases-october/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-09T20:35:00+00:00"
+    },
     {
       "title": "Maine’s Next Cooper Flagg? Fifth Grader’s Half-Court Shot Lands Him on ESPN",
       "url": "https://www.themainewire.com/2026/12/maines-next-cooper-flagg-fifth-graders-half-court-shot-lands-him-on-espn/",
@@ -30,20 +58,6 @@
       "published": "2026-12-09T17:26:15+00:00"
     },
     {
-      "title": "Condemned Caribou Garage Known to be Used by Homeless People Goes Up in Flame",
-      "url": "https://www.themainewire.com/2026/12/condemned-caribou-garage-known-to-be-used-by-homeless-people-goes-up-in-flame/",
-      "source": "The Maine Wire",
-      "tag": "",
-      "published": "2026-12-09T17:23:43+00:00"
-    },
-    {
-      "title": "Lincoln County Sheriff’s Office Says Falling Tree Killed Newcastle Driver",
-      "url": "https://www.themainewire.com/2026/12/lincoln-county-sheriffs-office-says-falling-tree-killed-newcastle-driver/",
-      "source": "The Maine Wire",
-      "tag": "",
-      "published": "2026-12-09T17:14:11+00:00"
-    },
-    {
       "title": "Lubec School Board considers mounting maintenance issues",
       "url": "https://themainemonitor.org/lubec-considers-mounting-school-maintenance-issues/",
       "source": "The Maine Monitor",
@@ -51,32 +65,60 @@
       "published": "2026-12-09T19:57:38+00:00"
     },
     {
-      "title": "Southern Maine town adopts temporary data center ban",
+      "title": "The Farm Bill Has an E15 Problem, and Six GOP Senators Aren’t Backing Down",
+      "url": "https://redstate.com/wardclark/2026/12/09/the-farm-bill-has-an-e15-problem-and-six-gop-senators-arent-backing-down-n2210310",
+      "source": "RedState",
+      "tag": "primary",
+      "published": "2026-12-09T20:55:04+00:00"
+    },
+    {
+      "title": "Smith receives Doty-Woodward Community Service Award",
+      "url": "https://www.bangordailynews.com/2026/12/09/bdn-maine/smith-receives-doty-woodward-community-service-award/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-09T21:19:00+00:00"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early",
+      "url": "https://www.bangordailynews.com/2026/12/09/nation/new-measles-vaccination-recommendation-for-babies/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-09T21:10:00+00:00"
+    },
+    {
+      "title": "Mitchell Institute votes to keep name after review",
+      "url": "https://www.bangordailynews.com/2026/12/09/politics/washington/mitchell-institute-votes-to-keep-name/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-09T20:43:00+00:00"
+    },
+    {
+      "title": "Marco Rubio Just Broke His Own Record. Here's What Happened.",
+      "url": "https://redstate.com/terichristoph/2026/12/09/marco-rubio-just-broke-his-own-record-heres-what-happened-n2210309",
+      "source": "RedState",
+      "tag": "primary",
+      "published": "2026-12-09T21:11:19+00:00"
+    },
+    {
+      "title": "Investigators seek information on Caribou fire",
+      "url": "https://www.bangordailynews.com/2026/12/09/aroostook/aroostook-police-courts/investigators-seek-information-on-caribou-fire/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-09T20:10:00+00:00"
+    },
+    {
+      "title": "Southern Maine town temporarily bans data centers",
       "url": "https://www.bangordailynews.com/2026/12/09/york/york-government/hollis-maine-data-center-ban/",
       "source": "Bangor Daily News",
       "tag": "",
       "published": "2026-12-09T19:44:00+00:00"
     },
     {
-      "title": "Brewer girls basketball holds on vs. Ellsworth for first win of season",
-      "url": "https://www.bangordailynews.com/2026/12/09/sports/high-school-basketball/brewer-girls-basketball-win-vs-ellsworth/",
-      "source": "Bangor Daily News",
+      "title": "Maine State Library returns to the Maine Cultural Building in Augusta",
+      "url": "https://www.sunjournal.com/2026/12/09/maine-state-library-returns-to-the-maine-cultural-building-in-augusta/",
+      "source": "Sun Journal",
       "tag": "",
-      "published": "2026-12-09T19:28:00+00:00"
-    },
-    {
-      "title": "Small town Minnesota police chief mourned as suspect charged with his killing",
-      "url": "https://www.bangordailynews.com/2026/12/09/nation/small-town-minnesota-police-chief-mourned-as-suspect-charged-with-his-killing/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-09T19:26:55+00:00"
-    },
-    {
-      "title": "Falmouth atop 1st Varsity Maine boys hockey poll of new season",
-      "url": "https://www.centralmaine.com/2026/12/09/falmouth-atop-1st-varsity-maine-boys-hockey-poll-of-new-season/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-09T17:32:00+00:00"
+      "published": "2026-12-09T21:23:26+00:00"
     },
     {
       "title": "POLL: Americans sour on NVIDIA CEO Huang...",
@@ -86,39 +128,67 @@
       "published": "2026-12-09T18:01:36+00:00"
     },
     {
-      "title": "Maine home sales slump stretched into November",
-      "url": "https://www.bangordailynews.com/2026/12/09/business/business-housing/maine-home-sales-report-november-2026/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-09T19:04:14+00:00"
-    },
-    {
-      "title": "Brewer councilor says she was misled before voting to allow data centers",
-      "url": "https://www.bangordailynews.com/2026/12/09/bangor/bangor-government/brewer-maine-data-center-vote-dani-ohalloran/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-09T18:46:41+00:00"
-    },
-    {
-      "title": "Boys north preview",
-      "url": "https://www.bangordailynews.com/2026/12/09/special-sections/boys-north-preview-0vzoa9n507wn-2/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-09T18:33:46+00:00"
-    },
-    {
-      "title": "Rangeley lot found to have only trace levels of petroleum in soil",
-      "url": "https://www.sunjournal.com/2026/12/09/rangeley-lot-found-to-have-only-trace-levels-of-petroleum-in-soil/",
+      "title": "2 train cars derailed Saturday in Auburn",
+      "url": "https://www.sunjournal.com/2026/12/09/two-train-cars-derailed-saturday-in-auburn/",
       "source": "Sun Journal",
       "tag": "",
-      "published": "2026-12-09T19:37:54+00:00"
+      "published": "2026-12-09T21:13:16+00:00"
     },
     {
-      "title": "Stocking stuffers word search",
-      "url": "https://www.sunjournal.com/2026/12/09/stocking-stuffers-word-search/",
+      "title": "Lewiston man held on $20K cash bail for allegedly strangling, robbing woman at knifepoint",
+      "url": "https://www.sunjournal.com/2026/12/09/lewiston-man-held-on-20k-cash-bail-for-allegedly-strangling-robbing-woman-at-knifepoint/",
       "source": "Sun Journal",
       "tag": "",
-      "published": "2026-12-09T19:36:12+00:00"
+      "published": "2026-12-09T21:05:55+00:00"
+    },
+    {
+      "title": "Rumford principal named 2027 Maine Principal of the Year",
+      "url": "https://www.sunjournal.com/2026/12/09/tom-danylik-named-2027-maine-principal-of-the-year/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-09T21:01:58+00:00"
+    },
+    {
+      "title": "Maine’s housing market hits seasonal slump",
+      "url": "https://www.sunjournal.com/2026/12/09/maines-housing-market-hits-seasonal-slump/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-09T21:01:21+00:00"
+    },
+    {
+      "title": "Mitchell Institute will not change its name over Jeffrey Epstein connections",
+      "url": "https://www.sunjournal.com/2026/12/09/mitchell-institute-will-not-change-its-name-over-jeffrey-epstein-connections/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-09T20:32:06+00:00"
+    },
+    {
+      "title": "Voters rejected South Portland’s public safety referendum. The city may try again",
+      "url": "https://www.pressherald.com/2026/12/09/voters-rejected-south-portlands-public-safety-referendum-the-city-may-try-again/",
+      "source": "Portland Press Herald",
+      "tag": "",
+      "published": "2026-12-09T20:53:33+00:00"
+    },
+    {
+      "title": "York’s Cliff Walk could get more funding in May 2027",
+      "url": "https://www.pressherald.com/2026/12/09/yorks-cliff-walk-could-get-more-funding-in-may-2027/",
+      "source": "Portland Press Herald",
+      "tag": "",
+      "published": "2026-12-09T20:43:20+00:00"
+    },
+    {
+      "title": "Mitchell Institute board votes to retain its name",
+      "url": "https://www.mainepublic.org/maine/2026-12-09/mitchell-institute-board-votes-to-retain-its-name",
+      "source": "Maine Public",
+      "tag": "",
+      "published": "2026-12-09T20:24:04+00:00"
+    },
+    {
+      "title": "‘Accidental’ panic alarm at Auburn Middle School on Tuesday sends staff, students into active shooter mode",
+      "url": "https://www.pressherald.com/2026/12/09/accidental-panic-alarm-at-auburn-middle-school-tuesday-sends-staff-students-into-active-shooter-mode/",
+      "source": "Portland Press Herald",
+      "tag": "",
+      "published": "2026-12-09T20:13:15+00:00"
     },
     {
       "title": "A Republican Party for Working Americans",
@@ -128,11 +198,11 @@
       "published": "2026-12-09T19:23:39+00:00"
     },
     {
-      "title": "Kingfield elects new member to Select Board",
-      "url": "https://www.sunjournal.com/2026/12/09/kingfield-elects-new-member-to-select-board/",
-      "source": "Sun Journal",
+      "title": "Farmington celebrates 50th annual Chester Greenwood Day",
+      "url": "https://www.centralmaine.com/2026/12/09/farmington-celebrates-50th-annual-chester-greenwood-day/",
+      "source": "Central Maine",
       "tag": "",
-      "published": "2026-12-09T18:42:40+00:00"
+      "published": "2026-12-09T20:00:14+00:00"
     },
     {
       "title": "Winthrop council updates town’s AI use policy",
@@ -142,67 +212,11 @@
       "published": "2026-12-09T19:45:34+00:00"
     },
     {
-      "title": "Elon Musk controls too much | Letter",
-      "url": "https://www.centralmaine.com/2026/12/09/elon-musk-controls-too-much-letter/",
+      "title": "Rangeley lot found to have only trace levels of petroleum in soil",
+      "url": "https://www.centralmaine.com/2026/12/09/rangeley-lot-found-to-have-only-trace-levels-of-petroleum-in-soil/",
       "source": "Central Maine",
       "tag": "",
-      "published": "2026-12-09T19:33:00+00:00"
-    },
-    {
-      "title": "Kennebunkport named among top 3 Maine Christmas destinations in national survey",
-      "url": "https://www.pressherald.com/2026/12/09/kennebunkport-named-among-top-3-maine-christmas-destinations-in-national-survey/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-12-09T19:32:47+00:00"
-    },
-    {
-      "title": "Oxford police officer injured in collision with car",
-      "url": "https://www.sunjournal.com/2026/12/09/oxford-police-officer-injured-in-collision-with-car/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-12-09T18:04:50+00:00"
-    },
-    {
-      "title": "Sanford appoints 2 new councilors, promotes deputy police chief",
-      "url": "https://www.pressherald.com/2026/12/09/sanford-appoints-2-new-councilors-promotes-deputy-police-chief/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-12-09T19:03:04+00:00"
-    },
-    {
-      "title": "Are we practicing the values we hope to teach our children? | Opinion",
-      "url": "https://www.centralmaine.com/2026/12/09/are-we-practicing-the-civic-values-we-teach-our-children-opinion/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-09T19:00:00+00:00"
-    },
-    {
-      "title": "Jay warns of email scam after school superintendent’s account hacked",
-      "url": "https://www.sunjournal.com/2026/12/09/jay-warns-of-email-scam-after-school-superintendents-account-hacked/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-12-09T17:38:27+00:00"
-    },
-    {
-      "title": "The Shakers’ Sister April Baxter has died",
-      "url": "https://www.sunjournal.com/2026/12/09/the-shakers-sister-april-baxter-has-died/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-12-09T17:27:07+00:00"
-    },
-    {
-      "title": "What to expect in York’s 5-year school consolidation plan",
-      "url": "https://www.pressherald.com/2026/12/09/what-to-expect-in-yorks-5-year-school-consolidation-plan/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-12-09T18:40:40+00:00"
-    },
-    {
-      "title": "Gray seeks applicants to fill seat vacated by resigned councilor",
-      "url": "https://www.pressherald.com/2026/12/09/gray-seeks-applicants-to-fill-seat-vacated-by-resigned-councilor/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-12-09T18:40:21+00:00"
+      "published": "2026-12-09T19:37:54+00:00"
     },
     {
       "title": "Sister April dies, leaving two remaining Shakers worldwide",
@@ -219,32 +233,11 @@
       "published": "2026-12-09T15:34:53+00:00"
     },
     {
-      "title": "Portland planning board narrowly votes against recommending Hearts of Pine rezoning changes",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-09/portland-planning-board-narrowly-votes-against-recommending-hearts-of-pine-rezoning-changes",
-      "source": "Maine Public",
-      "tag": "",
-      "published": "2026-12-09T12:10:36+00:00"
-    },
-    {
       "title": "Washington County officials successfully negotiate 2027 budget, but not without some tension",
       "url": "https://themainemonitor.org/washington-county-tensions-budget-negotiations/",
       "source": "The Maine Monitor",
       "tag": "",
       "published": "2026-12-08T14:09:12+00:00"
-    },
-    {
-      "title": "Poll: Overwhelming Majority of Americans Agree Lawmakers Should Not Be Able to Buy and Sell Stocks While in Office",
-      "url": "https://www.breitbart.com/politics/2026/12/08/poll-overwhelming-majority-of-americans-agree-lawmakers-should-not-be-able-to-buy-and-sell-stocks-while-in-office/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-08T23:04:48+00:00"
-    },
-    {
-      "title": "JD Vance Rebuts Wall Street: 'The American Dream Seems ... a Fantasy'",
-      "url": "https://www.breitbart.com/politics/2026/12/08/jd-vance-rebuts-wall-street-the-american-dream-seems-a-fantasy/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-08T22:52:56+00:00"
     },
     {
       "title": "Health center purchase resolves Belfast wetlands lapse",
@@ -266,13 +259,6 @@
       "source": "The Maine Monitor",
       "tag": "",
       "published": "2026-12-08T19:09:03+00:00"
-    },
-    {
-      "title": "Nolte: Embattled Joe Biden Presidential Library to Be Housed at Delaware Public Library",
-      "url": "https://www.breitbart.com/politics/2026/12/08/nolte-embattled-joe-biden-presidential-library-to-be-housed-at-delaware-public-library/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-08T20:22:51+00:00"
     }
   ]
 }
