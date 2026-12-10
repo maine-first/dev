@@ -1,26 +1,33 @@
 {
-  "updated": "2026-12-10T09:34:04+00:00",
+  "updated": "2026-12-10T11:25:31+00:00",
   "splash": {
-    "title": "A CMP transmission line project is getting pushback in Greater Portland. Here’s what you need to know.",
-    "url": "https://www.pressherald.com/2026/12/10/a-cmp-transmission-line-project-is-getting-pushback-in-greater-portland-heres-what-you-need-to-know/",
-    "source": "Portland Press Herald",
+    "title": "Portland Man Facing Federal False Claim Lawsuit After Obtaining $20k in Covid-Era Loans",
+    "url": "https://www.themainewire.com/2026/12/portland-man-facing-federal-false-claim-lawsuit-after-obtaining-20k-in-covid-era-loans/",
+    "source": "The Maine Wire",
     "tag": "",
-    "published": "2026-12-10T09:00:00+00:00"
+    "published": "2026-12-09T19:01:09+00:00"
   },
   "items": [
-    {
-      "title": "Portland Man Facing Federal False Claim Lawsuit After Obtaining $20k in Covid-Era Loans",
-      "url": "https://www.themainewire.com/2026/12/portland-man-facing-federal-false-claim-lawsuit-after-obtaining-20k-in-covid-era-loans/",
-      "source": "The Maine Wire",
-      "tag": "",
-      "published": "2026-12-09T19:01:09+00:00"
-    },
     {
       "title": "POLL: Americans sour on NVIDIA CEO Huang...",
       "url": "https://feedpress.me/link/20202/17566559/americans-sour-nvidia-ceo-huang-111352798.html",
       "source": "Drudge Report",
       "tag": "primary",
-      "published": "2026-12-10T08:04:36+00:00"
+      "published": "2026-12-10T11:10:36+00:00"
+    },
+    {
+      "title": "A CMP transmission line project is getting pushback in Greater Portland. Here’s what you need to know.",
+      "url": "https://www.pressherald.com/2026/12/10/a-cmp-transmission-line-project-is-getting-pushback-in-greater-portland-heres-what-you-need-to-know/",
+      "source": "Portland Press Herald",
+      "tag": "",
+      "published": "2026-12-10T09:00:00+00:00"
+    },
+    {
+      "title": "Rubio rips Zelensky's 'ungrateful' remarks...",
+      "url": "https://feedpress.me/link/20202/17566632/rubio-rips-zelenskys-ungrateful-remarks-says-ukraine-wouldnt-exist-without-us-support",
+      "source": "Drudge Report",
+      "tag": "primary",
+      "published": "2026-12-10T11:10:36+00:00"
     },
     {
       "title": "Oxford Police Officer Injured in Crash After Driver Attempted to Pass Him While His Emergency Lights Were Active",
@@ -35,13 +42,6 @@
       "source": "The Maine Wire",
       "tag": "",
       "published": "2026-12-09T20:35:22+00:00"
-    },
-    {
-      "title": "Rubio rips Zelensky's 'ungrateful' remarks...",
-      "url": "https://feedpress.me/link/20202/17566632/rubio-rips-zelenskys-ungrateful-remarks-says-ukraine-wouldnt-exist-without-us-support",
-      "source": "Drudge Report",
-      "tag": "primary",
-      "published": "2026-12-10T08:04:36+00:00"
     },
     {
       "title": "Maine’s Next Cooper Flagg? Fifth Grader’s Half-Court Shot Lands Him on ESPN",
@@ -63,6 +63,20 @@
       "source": "The Maine Wire",
       "tag": "",
       "published": "2026-12-09T17:26:15+00:00"
+    },
+    {
+      "title": "Bath mother, daughter described escalating fears before their murders",
+      "url": "https://www.pressherald.com/2026/12/10/newly-released-records-reveal-details-of-2024-double-murder-suicide-in-bath/",
+      "source": "Portland Press Herald",
+      "tag": "",
+      "published": "2026-12-10T11:00:00+00:00"
+    },
+    {
+      "title": "Republican Sen. proposes 1-year moratorium on data centers nationwide...",
+      "url": "https://feedpress.me/link/20202/17566638/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide",
+      "source": "Drudge Report",
+      "tag": "primary",
+      "published": "2026-12-10T11:10:36+00:00"
     },
     {
       "title": "A Mainer sees a man in the mirror. She’s fighting for surgery to change that.",
@@ -91,13 +105,6 @@
       "source": "Sun Journal",
       "tag": "",
       "published": "2026-12-10T09:00:00+00:00"
-    },
-    {
-      "title": "Maine’s immigrants deserve extra support this season | Letter",
-      "url": "https://www.centralmaine.com/2026/12/10/maines-immigrants-deserve-extra-support-this-season-letter/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-10T09:28:00+00:00"
     },
     {
       "title": "Listing agent pitches this nearly $6M Falmouth estate to Cooper Flagg",
@@ -142,6 +149,13 @@
       "published": "2026-12-10T06:00:00+00:00"
     },
     {
+      "title": "Maine’s immigrants deserve extra support this season | Letter",
+      "url": "https://www.centralmaine.com/2026/12/10/maines-immigrants-deserve-extra-support-this-season-letter/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-10T09:28:00+00:00"
+    },
+    {
       "title": "Biddeford seeks feedback on how to rework busy intersection that averages a crash every week",
       "url": "https://www.pressherald.com/2026/12/10/biddeford-seeks-feedback-on-how-to-rework-busy-intersection-that-averages-a-crash-every-week/",
       "source": "Portland Press Herald",
@@ -170,13 +184,6 @@
       "published": "2026-12-10T09:00:00+00:00"
     },
     {
-      "title": "Republican Sen. proposes 1-year moratorium on data centers nationwide...",
-      "url": "https://feedpress.me/link/20202/17566638/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide",
-      "source": "Drudge Report",
-      "tag": "primary",
-      "published": "2026-12-10T08:04:36+00:00"
-    },
-    {
       "title": "Democrat Khanna, Republican Massie Both Mulling 2028 Presidential Runs",
       "url": "https://www.breitbart.com/clips/2026/12/09/democrat-khanna-republican-massie-both-mulling-2028-presidential-runs/",
       "source": "Breitbart",
@@ -191,18 +198,18 @@
       "published": "2026-12-10T03:23:03+00:00"
     },
     {
-      "title": "Breitbart’s Boyle: Faith Will Be ‘Big Focus’ of Vance Trip to Greece for February Summit",
-      "url": "https://www.breitbart.com/politics/2026/12/09/jd-vance-faith-athens-summit-speech/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-10T00:39:55+00:00"
-    },
-    {
       "title": "Lubec School Board considers mounting maintenance issues",
       "url": "https://themainemonitor.org/lubec-considers-mounting-school-maintenance-issues/",
       "source": "The Maine Monitor",
       "tag": "",
       "published": "2026-12-09T19:57:38+00:00"
+    },
+    {
+      "title": "Breitbart’s Boyle: Faith Will Be ‘Big Focus’ of Vance Trip to Greece for February Summit",
+      "url": "https://www.breitbart.com/politics/2026/12/09/jd-vance-faith-athens-summit-speech/",
+      "source": "Breitbart",
+      "tag": "primary",
+      "published": "2026-12-10T00:39:55+00:00"
     },
     {
       "title": "No saving Kents Hill, trustees say at meeting",
@@ -212,18 +219,18 @@
       "published": "2026-12-10T01:51:38+00:00"
     },
     {
-      "title": "Maine chess players to take on international grandmasters competing in protest of Russia’s invasion of Ukraine",
-      "url": "https://www.sunjournal.com/2026/12/09/maine-chess-players-to-take-on-international-grandmasters-competing-in-protest-of-russias-invasion-of-ukraine/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-12-10T01:46:51+00:00"
-    },
-    {
       "title": "Rubio: We Don't 'Balance' the Priorities of U.S. and the World — 'It's 100% What's Good for Americans'",
       "url": "https://www.breitbart.com/politics/2026/12/09/rubio-we-dont-balance-the-priorities-of-us-and-the-world-its-100-whats-good-for-americans/",
       "source": "Breitbart",
       "tag": "primary",
       "published": "2026-12-09T23:39:23+00:00"
+    },
+    {
+      "title": "Maine chess players to take on international grandmasters competing in protest of Russia’s invasion of Ukraine",
+      "url": "https://www.sunjournal.com/2026/12/09/maine-chess-players-to-take-on-international-grandmasters-competing-in-protest-of-russias-invasion-of-ukraine/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-10T01:46:51+00:00"
     },
     {
       "title": "The Farm Bill Has an E15 Problem, and Six GOP Senators Aren’t Backing Down",
