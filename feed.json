@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:58:31+00:00",
+  "updated": "2026-12-17T06:52:29+00:00",
   "splash": {
     "title": "New FX/Hula Crime Drama: Maine Lobster Smuggling Feature Coming To A Dock Near You",
     "url": "https://www.themainewire.com/2026/12/new-fx-hula-crime-drama-maine-lobster-smuggling-feature-coming-to-a-dock-near-you/",
@@ -8,6 +8,13 @@
     "published": "2026-12-16T20:56:24+00:00"
   },
   "items": [
+    {
+      "title": "Trump's Pollster: Red State Voters Want Obamacare Tax Credits Restored and Supporting Them Would Save GOP Senators from Peril",
+      "url": "https://www.breitbart.com/politics/2026/12/16/trumps-pollster-red-state-voters-want-obamacare-tax-credits-restored-and-supporting-them-would-save-gop-senators-from-peril/",
+      "source": "Breitbart",
+      "tag": "primary",
+      "published": "2026-12-17T03:31:53+00:00"
+    },
     {
       "title": "Supreme Court Takes Up Trump Administration’s Bid to Toss E. Jean Carroll’s $83.3 Million Judgment",
       "url": "https://www.themainewire.com/2026/12/supreme-court-takes-up-trump-administrations-bid-to-toss-e-jean-carrolls-83-3-million-judgment/",
@@ -44,53 +51,81 @@
       "published": "2026-12-16T19:50:49+00:00"
     },
     {
-      "title": "Exclusive: Republican Senators Demand Review into California Law Levying Tax on Immigration Detention Facilities",
-      "url": "https://www.breitbart.com/politics/2026/12/16/republican-senators-demand-review-california-law-levying-taxes-immigration-detention-facilities/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-16T15:00:26+00:00"
-    },
-    {
       "title": "HAS VANCE LOST HIS CHANCE?",
       "url": "https://feedpress.me/link/20202/17571185/jd-vance-campaign-maga-midterms",
       "source": "Drudge Report",
       "tag": "primary",
-      "published": "2026-12-17T00:37:36+00:00"
+      "published": "2026-12-17T06:22:36+00:00"
     },
     {
-      "title": "Fort Fairfield angles for state economic development pilot program",
-      "url": "https://www.bangordailynews.com/2026/12/16/aroostook/aroostook-government/fort-fairfield-apply-economic-development-pilot-program/",
+      "title": "Presque Isle’s new airport terminal is 9 months behind schedule",
+      "url": "https://www.bangordailynews.com/2026/12/17/aroostook/aroostook-government/presque-isle-airport-terminal-construction-delay-joam40zk0w/",
       "source": "Bangor Daily News",
       "tag": "",
-      "published": "2026-12-17T00:18:00+00:00"
+      "published": "2026-12-17T06:00:00+00:00"
     },
     {
-      "title": "Penobscot County sheriff says 22 trips to Augusta haven’t fixed jail funding",
-      "url": "https://www.bangordailynews.com/2026/12/16/penobscot/penobscot-government/penobscot-county-sheriff-trips-to-augusta-havent-fixed-jail-funding/",
+      "title": "A $1.18M Bangor home shows how much it now costs to build a house",
+      "url": "https://www.bangordailynews.com/2026/12/17/business/business-housing/bangor-luxury-home-for-sale-construction-costs-joam40zk0w/",
       "source": "Bangor Daily News",
       "tag": "",
-      "published": "2026-12-16T22:35:00+00:00"
+      "published": "2026-12-17T06:00:00+00:00"
     },
     {
-      "title": "Aroostook County narrows potential jail sites to 5",
-      "url": "https://www.bangordailynews.com/2026/12/16/aroostook/aroostook-government/aroostook-county-potential-jail-sites/",
+      "title": "A proven program for children with disabilities is threatened by Maine labor regulations",
+      "url": "https://www.bangordailynews.com/2026/12/17/opinion/opinion-contributor/program-for-children-with-disabilities-threatened-by-maine-labor-regulations-joam40zk0w/",
       "source": "Bangor Daily News",
       "tag": "",
-      "published": "2026-12-16T22:25:00+00:00"
+      "published": "2026-12-17T06:00:00+00:00"
     },
     {
-      "title": "GOP Afraid To Implement the Big Beautiful Bill?",
-      "url": "https://www.realclearpolitics.com/congress/links/gop-afraid-to-implement-the-big-beautiful-bill-2026-12-16",
-      "source": "RealClearPolitics",
-      "tag": "poll",
-      "published": "2026-12-16T19:15:09+00:00"
-    },
-    {
-      "title": "Presque Isle man gets 22 years for propositioning minors on social media",
-      "url": "https://www.bangordailynews.com/2026/12/16/aroostook/aroostook-police-courts/joseph-maile-presque-isle-sentenced-attempted-child-sex-trafficking/",
+      "title": "These mushroom farmers want to add value to Maine’s forests, but the state has concerns",
+      "url": "https://www.bangordailynews.com/2026/12/17/homestead/gardening/maine-chaga-farm-joam40zk0w/",
       "source": "Bangor Daily News",
       "tag": "",
-      "published": "2026-12-16T22:06:00+00:00"
+      "published": "2026-12-17T06:00:00+00:00"
+    },
+    {
+      "title": "Belfast medical marijuana dispensary moving to former smoke shop property",
+      "url": "https://www.bangordailynews.com/2026/12/17/midcoast/midcoast-business/savage-farms-belfast-medical-marijuana-dispensary-moving-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-17T06:00:00+00:00"
+    },
+    {
+      "title": "Maine once prosecuted illegal fish stocking. The invasive fish are still there.",
+      "url": "https://www.bangordailynews.com/2026/12/17/outdoors/outdoors-contributors/illegal-fish-stocking-maine-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-17T06:00:00+00:00"
+    },
+    {
+      "title": "GOP Sen. McCormick: China's Access to Our Best Chips 'Beyond Our Wildest Imagination'",
+      "url": "https://www.breitbart.com/clips/2026/12/16/gop-sen-mccormick-chinas-access-to-our-best-chips-beyond-our-wildest-imagination/",
+      "source": "Breitbart",
+      "tag": "primary",
+      "published": "2026-12-17T02:59:12+00:00"
+    },
+    {
+      "title": "Republican Senator Receives Anonymous Opposition Research...",
+      "url": "https://feedpress.me/link/20202/17571115/republican-senator-received-anonymous-message-with-opposition-research-on-trump-cabinet-secretary-report",
+      "source": "Drudge Report",
+      "tag": "primary",
+      "published": "2026-12-17T06:22:36+00:00"
+    },
+    {
+      "title": "Poll: Republicans Back 'TrumpCare' by Wider Margin than Democrats",
+      "url": "https://www.breitbart.com/politics/2026/12/16/poll-republicans-back-trumpcare-by-wider-margin-than-democrats/",
+      "source": "Breitbart",
+      "tag": "primary",
+      "published": "2026-12-17T00:56:50+00:00"
+    },
+    {
+      "title": "Short-handed Celtics extend winning streak to 8",
+      "url": "https://www.centralmaine.com/2026/12/16/short-handed-celtics-extend-winning-streak-to-8/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-17T03:22:42+00:00"
     },
     {
       "title": "Jay Select Board selects new members for town Planning Board, Budget Committee",
@@ -100,11 +135,25 @@
       "published": "2026-12-16T17:51:23+00:00"
     },
     {
-      "title": "US man accused of planting bomb at Florida air base pleads not guilty after China kicks him out",
-      "url": "https://www.bangordailynews.com/2026/12/16/nation/us-man-accused-of-planting-bomb-at-florida-air-base-pleads-not-guilty-after-china-kicks-him-out/",
-      "source": "Bangor Daily News",
+      "title": "Maine Celtics secure spot in Winter Showcase",
+      "url": "https://www.centralmaine.com/2026/12/16/maine-celtics-secure-spot-in-winter-showcase/",
+      "source": "Central Maine",
       "tag": "",
-      "published": "2026-12-16T21:03:55+00:00"
+      "published": "2026-12-17T02:42:38+00:00"
+    },
+    {
+      "title": "Winslow girls hockey co-op gets back on track against Lewiston co-op",
+      "url": "https://www.centralmaine.com/2026/12/16/winslow-girls-hockey-co-op-gets-back-on-track-against-lewiston-co-op/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-17T02:41:13+00:00"
+    },
+    {
+      "title": "High schools Wednesday: Gardiner boys basketball surges past Nokomis",
+      "url": "https://www.centralmaine.com/2026/12/16/high-schools-wednesday-gardiner-boys-basketball-surges-past-nokomis/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-17T01:51:40+00:00"
     },
     {
       "title": "ABC to Cut Kimmel's Pay, Yank Show During Summer, in One-Year Deal for 2027-2028 Season",
@@ -114,28 +163,7 @@
       "published": "2026-12-16T21:44:13+00:00"
     },
     {
-      "title": "Missing Lincoln woman has been found safe",
-      "url": "https://www.bangordailynews.com/2026/12/16/penobscot/penobscot-police-courts/diana-ballard-lincoln-found-safe/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-16T20:47:00+00:00"
-    },
-    {
-      "title": "Republican Senator Receives Anonymous Opposition Research...",
-      "url": "https://feedpress.me/link/20202/17571115/republican-senator-received-anonymous-message-with-opposition-research-on-trump-cabinet-secretary-report",
-      "source": "Drudge Report",
-      "tag": "primary",
-      "published": "2026-12-17T00:37:36+00:00"
-    },
-    {
-      "title": "Ro Khanna’s Financial Disclosures Reveal Years of Investments in China-Linked Companies as Democrat Eyes 2028 White House Bid",
-      "url": "https://www.breitbart.com/politics/2026/12/16/ro-khannas-financial-disclosures-reveal-years-of-investments-in-china-linked-companies-as-democrat-eyes-2028-white-house-bid/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-16T21:22:34+00:00"
-    },
-    {
-      "title": "Winter storm warning issued for northern Maine, snow could reach coast",
+      "title": "Over 34,000 without power as winter storm lashes western and northern Maine",
       "url": "https://www.sunjournal.com/2026/12/16/winter-storm-warning-issued-for-northern-maine-snow-could-reach-coast/",
       "source": "Sun Journal",
       "tag": "",
@@ -205,27 +233,6 @@
       "published": "2026-12-16T21:25:55+00:00"
     },
     {
-      "title": "RSU 9 board talks declining enrollment, budgetary challenges of reduced per-student state aid",
-      "url": "https://themainemonitor.org/rsu9-declining-enrollment-budgetary-challenges/",
-      "source": "The Maine Monitor",
-      "tag": "",
-      "published": "2026-12-16T20:56:26+00:00"
-    },
-    {
-      "title": "Washington County 2024 audit echoes years of financial mismanagement, highlights recent improvements",
-      "url": "https://themainemonitor.org/washington-county-2024-audit-financial-mismanagement/",
-      "source": "The Maine Monitor",
-      "tag": "",
-      "published": "2026-12-16T20:36:44+00:00"
-    },
-    {
-      "title": "How Maine Democrats are working to give Hannah Pingree a Day 1 win on heating assistance",
-      "url": "https://www.centralmaine.com/2026/12/16/how-maine-democrats-are-working-to-give-hannah-pingree-a-day-1-win-on-heating-assistance/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-16T20:32:51+00:00"
-    },
-    {
       "title": "Republicans’ Newest 2028 Problem: Texas",
       "url": "https://www.realclearpolitics.com/state-elections/links/republicans-newest-2028-problem-texas-2026-12-16",
       "source": "RealClearPolitics",
@@ -240,11 +247,18 @@
       "published": "2026-12-16T12:18:08+00:00"
     },
     {
-      "title": "Pelosi: Hillary Clinton Was the Most Qualified Presidential Candidate in a Generation",
-      "url": "https://www.breitbart.com/clips/2026/12/16/pelosi-hillary-clinton-was-the-most-qualified-presidential-candidate-in-a-generation/",
-      "source": "Breitbart",
-      "tag": "primary",
-      "published": "2026-12-16T16:40:40+00:00"
+      "title": "RSU 9 board talks declining enrollment, budgetary challenges of reduced per-student state aid",
+      "url": "https://themainemonitor.org/rsu9-declining-enrollment-budgetary-challenges/",
+      "source": "The Maine Monitor",
+      "tag": "",
+      "published": "2026-12-16T20:56:26+00:00"
+    },
+    {
+      "title": "Washington County 2024 audit echoes years of financial mismanagement, highlights recent improvements",
+      "url": "https://themainemonitor.org/washington-county-2024-audit-financial-mismanagement/",
+      "source": "The Maine Monitor",
+      "tag": "",
+      "published": "2026-12-16T20:36:44+00:00"
     },
     {
       "title": "Lincolnville board advances competing food sovereignty measures to annual town meeting",
