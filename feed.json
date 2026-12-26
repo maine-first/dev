@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:42:20+00:00",
+  "updated": "2026-12-26T10:42:27+00:00",
   "splash": {
     "title": "Poll: GOP Primary Voters Pick Vance over Rubio 51% to 35%",
     "url": "https://www.breitbart.com/politics/2026/12/24/poll-gop-primary-voters-pick-vance-over-rubio-51-to-35/",
@@ -8,6 +8,27 @@
     "published": "2026-12-25T01:14:16+00:00"
   },
   "items": [
+    {
+      "title": "What happens when more Mainers lose SNAP and MaineCare? | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/26/what-happens-when-more-mainers-lose-snap-and-mainecare-opinion/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-26T09:55:00+00:00"
+    },
+    {
+      "title": "Rubio Donors See '28 Opening as JD Struggles...",
+      "url": "https://feedpress.me/link/20202/17576422/rubio-vance-2028-donors.html",
+      "source": "Drudge Report",
+      "tag": "primary",
+      "published": "2026-12-26T10:40:36+00:00"
+    },
+    {
+      "title": "Maine sued for a second time over lobster boat tracking rules",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-26/maine-sued-for-a-second-time-over-lobster-boat-tracking-rules",
+      "source": "Maine Public",
+      "tag": "",
+      "published": "2026-12-26T10:00:00+00:00"
+    },
     {
       "title": "Here’s List Of Miscellaneous Bills Congress Passed In 2026 You Probably Didn’t Notice",
       "url": "https://www.themainewire.com/2026/12/heres-list-of-miscellaneous-bills-congress-passed-in-2026-you-probably-didnt-notice/",
@@ -44,18 +65,95 @@
       "published": "2026-12-25T15:33:54+00:00"
     },
     {
-      "title": "Rubio Donors See '28 Opening as JD Struggles...",
-      "url": "https://feedpress.me/link/20202/17576422/rubio-vance-2028-donors.html",
-      "source": "Drudge Report",
-      "tag": "primary",
-      "published": "2026-12-26T03:37:36+00:00"
-    },
-    {
       "title": "What’s Open and Closed in Maine on Christmas Day? Major Retailers Shut Down Under State Law",
       "url": "https://www.themainewire.com/2026/12/whats-open-and-closed-in-maine-on-christmas-day-major-retailers-shut-down-under-state-law/",
       "source": "The Maine Wire",
       "tag": "",
       "published": "2026-12-25T15:20:48+00:00"
+    },
+    {
+      "title": "Community’s generosity ensures Toy Fund continues to make magic for families",
+      "url": "https://www.sunjournal.com/2026/12/26/communitys-generosity-ensures-toy-fund-continues-to-make-magic-for-families/",
+      "source": "Sun Journal",
+      "tag": "",
+      "published": "2026-12-26T09:00:00+00:00"
+    },
+    {
+      "title": "Duo protect themselves with umbrellas will walking in the rain in Oakland | Photo",
+      "url": "https://www.centralmaine.com/2026/12/26/duo-protect-themselves-with-umbrellas-will-walking-in-the-rain-in-oakland-photo/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-26T10:00:00+00:00"
+    },
+    {
+      "title": "Under Trump, Maine border agents shifted to arresting more people who've lived in the U.S for at least a year",
+      "url": "https://www.mainepublic.org/immigration/2026-12-26/under-trump-maine-border-agents-shifted-to-arresting-more-people-whove-lived-in-the-u-s-for-at-least-a-year",
+      "source": "Maine Public",
+      "tag": "",
+      "published": "2026-12-26T10:00:00+00:00"
+    },
+    {
+      "title": "A polite plea against tipping culture | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/26/a-polite-plea-against-tipping-culture-opinion/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-26T09:55:00+00:00"
+    },
+    {
+      "title": "Food truck to set up next month in downtown Rockland",
+      "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-culture/food-truck-to-set-up-next-month-in-downtown-rockland/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "title": "What a flock over the Bangor Mall taught me about identifying birds",
+      "url": "https://www.bangordailynews.com/2026/12/26/outdoors/wildlife/maine-bangor-mall-bird-identification-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "title": "Letter: Fox seems to be guarding hen house in Brewer",
+      "url": "https://www.bangordailynews.com/2026/12/26/opinion/letters/brewer-data-center-contractor-hire-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "title": "Wabanaki Nations look to new year with optimism",
+      "url": "https://www.bangordailynews.com/2026/12/26/opinion/opinion-contributor/maine-wabanaki-sovereignty-2027-optimism-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "title": "A salt marsh in Surry is washing away",
+      "url": "https://www.bangordailynews.com/2026/12/26/hancock/hancock-environment/surry-maine-emerton-brook-salt-marsh-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "tag": "",
+      "published": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "title": "Skowhegan ‘trash talk’ prompts study of transfer station",
+      "url": "https://www.centralmaine.com/2026/12/26/skowhegan-trash-talk-prompts-study-of-transfer-station/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-26T09:00:00+00:00"
+    },
+    {
+      "title": "How America should square up to Russia | Letter",
+      "url": "https://www.centralmaine.com/2026/12/26/how-america-should-square-up-to-russia-letter/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-26T09:00:00+00:00"
+    },
+    {
+      "title": "Trump doesn’t care about Americans’ safety, welfare | Letter",
+      "url": "https://www.centralmaine.com/2026/12/26/trump-doesnt-care-about-americans-safety-welfare-letter/",
+      "source": "Central Maine",
+      "tag": "",
+      "published": "2026-12-26T09:00:00+00:00"
     },
     {
       "title": "Woman killed in Mars Hill fire",
@@ -65,53 +163,11 @@
       "published": "2026-12-26T01:54:44+00:00"
     },
     {
-      "title": "An entire coastal Maine town is still in the dark on Christmas",
-      "url": "https://www.bangordailynews.com/2026/12/25/hancock/hancock-environment/lamoine-maine-christmas-2026-storm-power-outages/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-25T21:28:13+00:00"
-    },
-    {
-      "title": "Storm flooding forces downtown Bangor coffee shop to close",
-      "url": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-business/bangor-maine-christmas-storm-flooding-chimera-coffee-closed/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-25T20:58:28+00:00"
-    },
-    {
       "title": "Newsom's New Entry in the 'Thirsty for 2028' Games Shows Trump Living Rent-Free in His Head",
       "url": "https://redstate.com/nick-arama/2026/12/25/newsoms-new-entry-in-the-thirsty-for-2028-games-n2210884",
       "source": "RedState",
       "tag": "primary",
       "published": "2026-12-25T21:48:00+00:00"
-    },
-    {
-      "title": "Bangor Area Homeless Shelter inspires community through Christmas meals",
-      "url": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-business/bangor-area-homeless-shelter-inspires-community-through-christmas-meals/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-25T20:42:06+00:00"
-    },
-    {
-      "title": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
-      "url": "https://www.bangordailynews.com/2026/12/25/nation/visa-executive-working-at-fifa-world-cup-says-hotel-wont-pay-for-losing-100000-in-jewelry/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-25T20:12:39+00:00"
-    },
-    {
-      "title": "Power restored to most in Bangor after Christmas outage",
-      "url": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-environment/bangor-maine-christmas-2026-power-outages-versant/",
-      "source": "Bangor Daily News",
-      "tag": "",
-      "published": "2026-12-25T19:54:05+00:00"
-    },
-    {
-      "title": "Celtics rout Heat, extend winning streak",
-      "url": "https://www.centralmaine.com/2026/12/25/celtics-rout-heat-extending-winning-streak/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-25T23:38:30+00:00"
     },
     {
       "title": "Poll: 87% of Venezuelans Would Never Forgive Socialists for Country's Near-Destruction",
@@ -170,13 +226,6 @@
       "published": "2026-12-24T17:28:14+00:00"
     },
     {
-      "title": "Maine warns of moldy medical marijuana flower, pre-rolls",
-      "url": "https://www.sunjournal.com/2026/12/24/maine-warns-of-moldy-medical-marijuana-flower-pre-rolls/",
-      "source": "Sun Journal",
-      "tag": "",
-      "published": "2026-12-24T13:29:30+00:00"
-    },
-    {
       "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
       "url": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
       "source": "Portland Press Herald",
@@ -184,53 +233,11 @@
       "published": "2026-12-24T19:52:02+00:00"
     },
     {
-      "title": "Baseball needs unions just as much as the rest of us | Letter",
-      "url": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-24T16:50:06+00:00"
-    },
-    {
-      "title": "Varsity Maine Football Player of the Year: Lucas Klehn, Bonny Eagle",
-      "url": "https://www.centralmaine.com/2026/12/24/varsity-maine-football-player-of-the-year-lucas-klehn-bonny-eagle/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-24T15:41:00+00:00"
-    },
-    {
-      "title": "Windham Middle School’s ‘Christmas Angels’ program allows anonymous donors to buy holiday gifts for local children",
-      "url": "https://www.pressherald.com/2026/12/24/windham-middle-schools-christmas-angels-program-allows-anonymous-donors-to-buy-holiday-gifts-for-local-children/",
-      "source": "Portland Press Herald",
-      "tag": "",
-      "published": "2026-12-24T15:28:45+00:00"
-    },
-    {
-      "title": "Meet the 2026 Varsity Maine All-State Football team",
-      "url": "https://www.centralmaine.com/2026/12/24/meet-the-2026-varsity-maine-all-state-football-team/",
-      "source": "Central Maine",
-      "tag": "",
-      "published": "2026-12-24T15:16:00+00:00"
-    },
-    {
-      "title": "Hannah Pingree names four more cabinet nominees",
-      "url": "https://www.mainepublic.org/politics/2026-12-23/hannah-pingree-names-four-more-cabinet-members",
-      "source": "Maine Public",
-      "tag": "",
-      "published": "2026-12-23T21:45:27+00:00"
-    },
-    {
       "title": "Waterville officials increase fees for outdoor dining in city-owned spaces, like sidewalks",
       "url": "https://themainemonitor.org/waterville-increase-fees-outdoor-dining/",
       "source": "The Maine Monitor",
       "tag": "",
       "published": "2026-12-23T21:21:13+00:00"
-    },
-    {
-      "title": "Eastern Maine Development Corp. reports more people used its workforce services in last fiscal year",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-23/eastern-maine-development-corp-reports-more-people-used-its-workforce-services-in-last-fiscal-year",
-      "source": "Maine Public",
-      "tag": "",
-      "published": "2026-12-23T20:32:54+00:00"
     },
     {
       "title": "Sumner voters will have a say on new camper ordinance at annual town meeting in June",
